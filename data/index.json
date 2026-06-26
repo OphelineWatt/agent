@@ -1,0 +1,20 @@
+[
+  {
+    "source": "dm_ventes_commercial",
+    "text": "CA, marge et canal des ventes NovaRetail.",
+    "embedding": [
+      0.1,
+      0.1,
+      0.2
+    ]
+  },
+  {
+    "source": "dm_marketing_client",
+    "text": "Segments clients, churn et régions de NovaRetail.",
+    "embedding": [
+      0.2,
+      0.2,
+      0.1
+    ]
+  }
+]

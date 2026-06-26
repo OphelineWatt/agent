@@ -1,0 +1,51 @@
+campagne_id,nom,type,date_envoi,nb_destinataires,taux_ouverture,taux_clic,cout_eur
+CAMP-001,Campagne Lancement 1,display,2023-12-22,8273,0.176,0.052,7272.06
+CAMP-002,Campagne Lancement 2,push,2024-06-15,12698,0.432,0.049,6512.55
+CAMP-003,Campagne Lancement 3,social,2024-01-14,10751,0.404,0.081,211.37
+CAMP-004,Campagne Black Friday 4,social,2024-07-06,842,0.118,0.023,4321.08
+CAMP-005,Campagne Lancement 5,email,2023-04-16,5409,0.329,0.05,1195.94
+CAMP-006,Campagne Soldes 6,sms,2023-07-08,9524,0.227,0.087,5304.27
+CAMP-007,Campagne Soldes 7,social,2023-04-30,11530,0.154,0.055,7659.45
+CAMP-008,Campagne Soldes 8,display,2023-04-14,7072,0.137,0.04,511.48
+CAMP-009,Campagne Lancement 9,push,2024-03-17,1742,0.109,0.068,4405.09
+CAMP-010,Campagne Soldes 10,sms,2024-10-12,10455,0.138,0.085,6620.18
+CAMP-011,Campagne Lancement 11,email,2024-11-20,2753,0.401,0.015,7624.71
+CAMP-012,Campagne Black Friday 12,sms,2023-06-09,8078,0.189,0.028,4282.92
+CAMP-013,Campagne Black Friday 13,push,2024-11-19,13529,0.214,0.051,6616.13
+CAMP-014,Campagne Black Friday 14,display,2024-10-30,5656,0.316,0.086,1742.91
+CAMP-015,Campagne Fidelite 15,email,2023-11-12,1628,0.163,0.035,3696.24
+CAMP-016,Campagne Soldes 16,social,2024-06-07,14973,0.382,0.036,5757.36
+CAMP-017,Campagne Fidelite 17,sms,2024-04-03,4431,0.393,0.081,5395.51
+CAMP-018,Campagne Black Friday 18,email,2024-01-29,5198,0.389,0.022,4751.21
+CAMP-019,Campagne Lancement 19,email,2023-01-16,14964,0.378,0.081,729.85
+CAMP-020,Campagne Soldes 20,email,2024-04-23,10651,0.178,0.081,4502.91
+CAMP-021,Campagne Fidelite 21,email,2024-03-02,13613,0.269,0.087,5022.37
+CAMP-022,Campagne Soldes 22,social,2023-01-16,2327,0.359,0.105,4861.22
+CAMP-023,Campagne Black Friday 23,social,2023-03-13,1970,0.35,0.021,1155.17
+CAMP-024,Campagne Fidelite 24,push,2024-09-25,6399,0.193,0.117,2904.32
+CAMP-025,Campagne Soldes 25,push,2024-08-05,5522,0.422,0.019,4173.66
+CAMP-026,Campagne Soldes 26,email,2023-05-11,13972,0.404,0.033,2557.82
+CAMP-027,Campagne Lancement 27,display,2024-11-12,9944,0.162,0.042,1725.97
+CAMP-028,Campagne Fidelite 28,social,2024-08-22,9369,0.242,0.065,4241.95
+CAMP-029,Campagne Soldes 29,social,2023-03-01,14870,0.198,0.079,4936.41
+CAMP-030,Campagne Lancement 30,display,2024-02-17,13125,0.429,0.085,1180.34
+CAMP-031,Campagne Lancement 31,email,2023-03-01,604,0.24,0.021,7558.03
+CAMP-032,Campagne Lancement 32,display,2024-05-17,11591,0.427,0.065,1370.57
+CAMP-033,Campagne Soldes 33,sms,2023-04-10,5987,0.414,0.109,824.42
+CAMP-034,Campagne Fidelite 34,social,2023-04-16,13803,0.244,0.015,6050.88
+CAMP-035,Campagne Lancement 35,social,2024-08-20,13757,0.352,0.07,5632.14
+CAMP-036,Campagne Lancement 36,sms,2024-03-27,2309,0.101,0.082,6153.62
+CAMP-037,Campagne Black Friday 37,email,2024-10-17,7751,0.378,0.028,1326.28
+CAMP-038,Campagne Fidelite 38,sms,2023-09-03,14090,0.322,0.069,4256.33
+CAMP-039,Campagne Fidelite 39,display,2024-02-14,14580,0.397,0.064,6268.3
+CAMP-040,Campagne Black Friday 40,email,2024-11-01,7350,0.13,0.104,7926.73
+CAMP-041,Campagne Lancement 41,email,2023-03-20,5075,0.171,0.083,4644.51
+CAMP-042,Campagne Lancement 42,push,2024-11-26,867,0.118,0.027,5171.35
+CAMP-043,Campagne Soldes 43,email,2023-11-28,12080,0.166,0.042,5586.14
+CAMP-044,Campagne Lancement 44,email,2024-08-07,7089,0.286,0.031,7914.16
+CAMP-045,Campagne Lancement 45,display,2023-05-29,4857,0.237,0.03,6029.77
+CAMP-046,Campagne Lancement 46,social,2023-09-12,10430,0.116,0.099,7549.64
+CAMP-047,Campagne Soldes 47,display,2024-03-17,1228,0.395,0.049,3721.49
+CAMP-048,Campagne Lancement 48,push,2024-08-05,3899,0.427,0.113,5515.21
+CAMP-049,Campagne Fidelite 49,sms,2023-04-14,6294,0.325,0.024,2534.03
+CAMP-050,Campagne Soldes 50,push,2023-10-29,7360,0.29,0.05,2070.44

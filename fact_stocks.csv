@@ -1,0 +1,9 @@
+fournisseur_id,nom_fournisseur,pays,delai_livraison_jours,score_qualite
+FOU-001,TechDistrib France,France,10,4.5
+FOU-002,EuroGadgets GmbH,France,10,4.7
+FOU-003,AsiaConnect Ltd,Suede,11,3.9
+FOU-004,MaisonPlus SARL,Chine,8,3.7
+FOU-005,StyleAccess SA,Allemagne,11,4.4
+FOU-006,NordicSupply AB,Pays-Bas,5,4.2
+FOU-007,IberiaTech SL,Allemagne,20,4.5
+FOU-008,BeneluxParts BV,Allemagne,17,3.8

@@ -1,0 +1,1201 @@
+produit_id,nom_produit,categorie,sous_categorie,fournisseur_id,prix_achat_ht,prix_vente_ht,poids_kg,actif
+PRD-00001,Smartphone 1,Electronique,Smartphone,FOU-004,395.86,531.24,3.44,1
+PRD-00002,Smartphone 2,Electronique,Smartphone,FOU-001,311.52,379.65,4.03,1
+PRD-00003,Smartphone 3,Electronique,Smartphone,FOU-006,31.14,44.34,1.1,1
+PRD-00004,Smartphone 4,Electronique,Smartphone,FOU-003,354.45,475.98,1.36,1
+PRD-00005,Smartphone 5,Electronique,Smartphone,FOU-007,226.74,278.62,4.49,1
+PRD-00006,Smartphone 6,Electronique,Smartphone,FOU-008,91.63,132.8,0.5,0
+PRD-00007,Smartphone 7,Electronique,Smartphone,FOU-007,48.31,64.65,3.0,1
+PRD-00008,Smartphone 8,Electronique,Smartphone,FOU-005,240.38,310.19,4.86,1
+PRD-00009,Smartphone 9,Electronique,Smartphone,FOU-005,9.54,13.03,3.85,1
+PRD-00010,Smartphone 10,Electronique,Smartphone,FOU-001,120.93,144.81,4.77,1
+PRD-00011,Smartphone 11,Electronique,Smartphone,FOU-003,109.04,141.77,2.56,1
+PRD-00012,Smartphone 12,Electronique,Smartphone,FOU-004,251.99,353.42,0.81,1
+PRD-00013,Smartphone 13,Electronique,Smartphone,FOU-001,218.05,301.69,3.01,1
+PRD-00014,Smartphone 14,Electronique,Smartphone,FOU-005,49.19,61.93,1.24,1
+PRD-00015,Smartphone 15,Electronique,Smartphone,FOU-008,229.11,268.89,4.09,1
+PRD-00016,Smartphone 16,Electronique,Smartphone,FOU-008,215.42,255.86,4.74,1
+PRD-00017,Smartphone 17,Electronique,Smartphone,FOU-004,213.43,284.28,4.65,1
+PRD-00018,Smartphone 18,Electronique,Smartphone,FOU-007,277.5,378.48,4.98,1
+PRD-00019,Smartphone 19,Electronique,Smartphone,FOU-002,178.05,232.4,1.28,1
+PRD-00020,Smartphone 20,Electronique,Smartphone,FOU-004,13.31,17.52,0.09,1
+PRD-00021,Smartphone 21,Electronique,Smartphone,FOU-001,28.26,33.07,4.31,1
+PRD-00022,Smartphone 22,Electronique,Smartphone,FOU-004,99.01,133.73,2.72,1
+PRD-00023,Smartphone 23,Electronique,Smartphone,FOU-004,353.54,467.69,3.93,1
+PRD-00024,Smartphone 24,Electronique,Smartphone,FOU-007,80.21,94.57,1.8,1
+PRD-00025,Smartphone 25,Electronique,Smartphone,FOU-002,346.22,403.78,0.35,1
+PRD-00026,Smartphone 26,Electronique,Smartphone,FOU-004,321.23,379.94,0.99,1
+PRD-00027,Smartphone 27,Electronique,Smartphone,FOU-004,171.64,211.73,4.38,1
+PRD-00028,Smartphone 28,Electronique,Smartphone,FOU-002,324.17,456.04,0.3,1
+PRD-00029,Smartphone 29,Electronique,Smartphone,FOU-004,335.23,482.97,0.87,1
+PRD-00030,Smartphone 30,Electronique,Smartphone,FOU-001,89.43,113.6,0.86,0
+PRD-00031,Smartphone 31,Electronique,Smartphone,FOU-008,159.22,227.36,1.46,1
+PRD-00032,Smartphone 32,Electronique,Smartphone,FOU-008,293.55,406.57,0.82,1
+PRD-00033,Smartphone 33,Electronique,Smartphone,FOU-001,387.64,513.14,3.75,1
+PRD-00034,Smartphone 34,Electronique,Smartphone,FOU-003,235.75,306.68,0.33,1
+PRD-00035,Smartphone 35,Electronique,Smartphone,FOU-002,341.28,399.49,3.39,1
+PRD-00036,Smartphone 36,Electronique,Smartphone,FOU-004,52.36,74.2,2.92,0
+PRD-00037,Smartphone 37,Electronique,Smartphone,FOU-006,37.38,50.36,4.68,1
+PRD-00038,Smartphone 38,Electronique,Smartphone,FOU-007,287.9,351.7,0.7,1
+PRD-00039,Smartphone 39,Electronique,Smartphone,FOU-002,185.6,265.17,0.1,1
+PRD-00040,Smartphone 40,Electronique,Smartphone,FOU-004,227.38,268.31,2.55,1
+PRD-00041,Smartphone 41,Electronique,Smartphone,FOU-004,142.86,167.24,1.88,1
+PRD-00042,Smartphone 42,Electronique,Smartphone,FOU-001,334.33,455.04,3.36,1
+PRD-00043,Smartphone 43,Electronique,Smartphone,FOU-003,373.04,440.59,1.36,1
+PRD-00044,Smartphone 44,Electronique,Smartphone,FOU-005,298.25,356.9,3.04,1
+PRD-00045,Smartphone 45,Electronique,Smartphone,FOU-005,85.42,114.49,2.55,1
+PRD-00046,Smartphone 46,Electronique,Smartphone,FOU-007,363.72,423.82,4.16,0
+PRD-00047,Smartphone 47,Electronique,Smartphone,FOU-005,136.75,162.63,0.85,1
+PRD-00048,Smartphone 48,Electronique,Smartphone,FOU-002,283.74,374.05,0.42,1
+PRD-00049,Smartphone 49,Electronique,Smartphone,FOU-006,362.05,475.62,2.93,1
+PRD-00050,Smartphone 50,Electronique,Smartphone,FOU-001,55.34,68.76,4.5,1
+PRD-00051,Smartphone 51,Electronique,Smartphone,FOU-007,103.56,122.29,4.87,1
+PRD-00052,Smartphone 52,Electronique,Smartphone,FOU-003,370.68,452.61,4.88,1
+PRD-00053,Smartphone 53,Electronique,Smartphone,FOU-006,353.16,408.76,3.92,1
+PRD-00054,Smartphone 54,Electronique,Smartphone,FOU-004,269.61,369.51,1.37,1
+PRD-00055,Smartphone 55,Electronique,Smartphone,FOU-008,47.7,67.34,1.15,1
+PRD-00056,Smartphone 56,Electronique,Smartphone,FOU-004,186.82,231.95,1.15,1
+PRD-00057,Smartphone 57,Electronique,Smartphone,FOU-002,162.39,200.32,4.84,1
+PRD-00058,Smartphone 58,Electronique,Smartphone,FOU-006,258.39,328.13,4.7,1
+PRD-00059,Smartphone 59,Electronique,Smartphone,FOU-005,388.31,467.36,0.24,1
+PRD-00060,Smartphone 60,Electronique,Smartphone,FOU-007,141.55,196.18,3.05,1
+PRD-00061,Smartphone 61,Electronique,Smartphone,FOU-005,157.15,207.91,0.27,1
+PRD-00062,Smartphone 62,Electronique,Smartphone,FOU-004,210.37,292.83,1.85,1
+PRD-00063,Smartphone 63,Electronique,Smartphone,FOU-006,267.37,333.96,3.33,1
+PRD-00064,Smartphone 64,Electronique,Smartphone,FOU-007,360.52,469.45,1.66,1
+PRD-00065,Smartphone 65,Electronique,Smartphone,FOU-007,223.99,270.48,3.4,1
+PRD-00066,Smartphone 66,Electronique,Smartphone,FOU-001,248.13,307.75,1.55,1
+PRD-00067,Smartphone 67,Electronique,Smartphone,FOU-006,315.37,420.07,2.35,1
+PRD-00068,Smartphone 68,Electronique,Smartphone,FOU-003,89.41,115.51,3.31,1
+PRD-00069,Smartphone 69,Electronique,Smartphone,FOU-002,267.22,356.95,4.1,1
+PRD-00070,Smartphone 70,Electronique,Smartphone,FOU-004,270.75,329.61,0.78,0
+PRD-00071,Smartphone 71,Electronique,Smartphone,FOU-002,393.65,524.89,2.3,1
+PRD-00072,Smartphone 72,Electronique,Smartphone,FOU-007,232.39,317.33,2.5,1
+PRD-00073,Smartphone 73,Electronique,Smartphone,FOU-002,264.14,304.2,3.9,1
+PRD-00074,Smartphone 74,Electronique,Smartphone,FOU-008,322.62,438.37,0.3,1
+PRD-00075,Smartphone 75,Electronique,Smartphone,FOU-008,340.09,437.67,3.35,1
+PRD-00076,Smartphone 76,Electronique,Smartphone,FOU-008,240.2,344.69,3.08,1
+PRD-00077,Smartphone 77,Electronique,Smartphone,FOU-008,204.39,285.98,4.49,1
+PRD-00078,Smartphone 78,Electronique,Smartphone,FOU-004,192.5,236.34,4.21,1
+PRD-00079,Smartphone 79,Electronique,Smartphone,FOU-004,312.18,404.39,1.41,1
+PRD-00080,Smartphone 80,Electronique,Smartphone,FOU-006,117.86,145.15,4.47,1
+PRD-00081,Smartphone 81,Electronique,Smartphone,FOU-003,64.58,81.69,3.55,1
+PRD-00082,Tablette 1,Electronique,Tablette,FOU-007,166.0,217.92,0.36,1
+PRD-00083,Tablette 2,Electronique,Tablette,FOU-001,158.84,219.35,4.29,1
+PRD-00084,Tablette 3,Electronique,Tablette,FOU-006,155.25,178.81,1.53,1
+PRD-00085,Tablette 4,Electronique,Tablette,FOU-004,357.2,500.34,2.47,1
+PRD-00086,Tablette 5,Electronique,Tablette,FOU-007,196.83,249.32,3.63,1
+PRD-00087,Tablette 6,Electronique,Tablette,FOU-001,368.22,531.79,4.54,1
+PRD-00088,Tablette 7,Electronique,Tablette,FOU-007,266.88,313.63,0.72,1
+PRD-00089,Tablette 8,Electronique,Tablette,FOU-004,24.86,31.42,2.3,1
+PRD-00090,Tablette 9,Electronique,Tablette,FOU-007,352.46,434.75,1.3,1
+PRD-00091,Tablette 10,Electronique,Tablette,FOU-006,12.66,16.61,1.16,1
+PRD-00092,Tablette 11,Electronique,Tablette,FOU-001,383.13,445.23,4.75,1
+PRD-00093,Tablette 12,Electronique,Tablette,FOU-003,13.05,15.6,2.39,1
+PRD-00094,Tablette 13,Electronique,Tablette,FOU-005,379.36,489.19,3.85,1
+PRD-00095,Tablette 14,Electronique,Tablette,FOU-002,244.86,336.53,3.9,1
+PRD-00096,Tablette 15,Electronique,Tablette,FOU-005,127.86,169.24,2.9,1
+PRD-00097,Tablette 16,Electronique,Tablette,FOU-004,153.25,219.52,0.43,1
+PRD-00098,Tablette 17,Electronique,Tablette,FOU-005,252.76,298.4,4.26,1
+PRD-00099,Tablette 18,Electronique,Tablette,FOU-001,52.82,76.33,1.77,1
+PRD-00100,Tablette 19,Electronique,Tablette,FOU-006,151.38,197.06,0.11,1
+PRD-00101,Tablette 20,Electronique,Tablette,FOU-006,198.63,254.26,3.2,1
+PRD-00102,Tablette 21,Electronique,Tablette,FOU-005,284.39,364.2,3.1,1
+PRD-00103,Tablette 22,Electronique,Tablette,FOU-005,310.98,401.0,1.65,1
+PRD-00104,Tablette 23,Electronique,Tablette,FOU-008,374.18,461.62,1.26,1
+PRD-00105,Tablette 24,Electronique,Tablette,FOU-001,246.08,310.97,2.5,1
+PRD-00106,Tablette 25,Electronique,Tablette,FOU-005,197.58,248.25,1.73,1
+PRD-00107,Tablette 26,Electronique,Tablette,FOU-001,281.97,347.64,2.61,1
+PRD-00108,Tablette 27,Electronique,Tablette,FOU-004,100.34,127.63,3.47,1
+PRD-00109,Tablette 28,Electronique,Tablette,FOU-002,198.87,276.01,1.51,1
+PRD-00110,Tablette 29,Electronique,Tablette,FOU-006,101.11,136.42,2.39,1
+PRD-00111,Tablette 30,Electronique,Tablette,FOU-006,173.07,237.76,1.79,1
+PRD-00112,Tablette 31,Electronique,Tablette,FOU-004,126.12,153.76,1.61,1
+PRD-00113,Tablette 32,Electronique,Tablette,FOU-004,380.6,516.49,1.12,1
+PRD-00114,Tablette 33,Electronique,Tablette,FOU-005,291.21,420.21,4.9,1
+PRD-00115,Tablette 34,Electronique,Tablette,FOU-005,122.02,153.53,0.12,1
+PRD-00116,Tablette 35,Electronique,Tablette,FOU-005,113.35,163.48,3.5,1
+PRD-00117,Tablette 36,Electronique,Tablette,FOU-001,348.04,451.5,2.89,1
+PRD-00118,Tablette 37,Electronique,Tablette,FOU-001,178.99,215.74,1.3,1
+PRD-00119,Tablette 38,Electronique,Tablette,FOU-008,50.06,58.55,0.42,1
+PRD-00120,Tablette 39,Electronique,Tablette,FOU-005,26.18,31.28,0.47,1
+PRD-00121,Tablette 40,Electronique,Tablette,FOU-004,225.44,287.4,3.89,1
+PRD-00122,Tablette 41,Electronique,Tablette,FOU-007,363.86,450.9,1.56,1
+PRD-00123,Tablette 42,Electronique,Tablette,FOU-004,245.8,337.24,3.15,1
+PRD-00124,Tablette 43,Electronique,Tablette,FOU-002,37.07,45.3,0.82,1
+PRD-00125,Tablette 44,Electronique,Tablette,FOU-001,277.3,357.99,1.2,1
+PRD-00126,Tablette 45,Electronique,Tablette,FOU-004,282.68,363.59,4.62,1
+PRD-00127,Tablette 46,Electronique,Tablette,FOU-004,251.9,339.65,2.15,1
+PRD-00128,Tablette 47,Electronique,Tablette,FOU-003,260.82,371.02,0.4,1
+PRD-00129,Tablette 48,Electronique,Tablette,FOU-005,126.51,173.91,2.22,1
+PRD-00130,Tablette 49,Electronique,Tablette,FOU-005,125.12,159.0,2.53,1
+PRD-00131,Tablette 50,Electronique,Tablette,FOU-007,36.77,42.73,3.69,1
+PRD-00132,Tablette 51,Electronique,Tablette,FOU-001,15.22,18.55,5.0,1
+PRD-00133,Tablette 52,Electronique,Tablette,FOU-003,111.46,129.52,2.38,1
+PRD-00134,Tablette 53,Electronique,Tablette,FOU-007,366.85,441.85,3.19,1
+PRD-00135,Tablette 54,Electronique,Tablette,FOU-006,41.04,51.48,1.64,1
+PRD-00136,Tablette 55,Electronique,Tablette,FOU-008,68.53,87.27,1.48,1
+PRD-00137,Tablette 56,Electronique,Tablette,FOU-008,326.36,429.17,0.49,1
+PRD-00138,Tablette 57,Electronique,Tablette,FOU-001,50.79,70.18,3.31,1
+PRD-00139,Tablette 58,Electronique,Tablette,FOU-006,168.23,202.93,3.13,1
+PRD-00140,Tablette 59,Electronique,Tablette,FOU-005,179.61,209.33,2.77,1
+PRD-00141,Tablette 60,Electronique,Tablette,FOU-002,178.06,242.07,0.19,1
+PRD-00142,Tablette 61,Electronique,Tablette,FOU-005,320.73,437.13,2.78,1
+PRD-00143,Tablette 62,Electronique,Tablette,FOU-002,41.82,60.54,2.33,1
+PRD-00144,Tablette 63,Electronique,Tablette,FOU-005,333.7,433.65,2.57,1
+PRD-00145,Tablette 64,Electronique,Tablette,FOU-004,334.72,483.36,2.31,1
+PRD-00146,Tablette 65,Electronique,Tablette,FOU-003,80.29,106.77,4.33,1
+PRD-00147,Tablette 66,Electronique,Tablette,FOU-005,317.05,404.07,4.11,1
+PRD-00148,Tablette 67,Electronique,Tablette,FOU-008,122.93,163.02,4.33,1
+PRD-00149,Tablette 68,Electronique,Tablette,FOU-007,196.31,245.33,2.3,1
+PRD-00150,Tablette 69,Electronique,Tablette,FOU-007,79.52,108.09,1.21,1
+PRD-00151,Tablette 70,Electronique,Tablette,FOU-007,22.24,30.54,1.96,1
+PRD-00152,Tablette 71,Electronique,Tablette,FOU-008,329.2,475.45,4.83,1
+PRD-00153,Tablette 72,Electronique,Tablette,FOU-002,386.31,482.73,4.38,1
+PRD-00154,Tablette 73,Electronique,Tablette,FOU-003,212.75,273.83,2.08,1
+PRD-00155,Tablette 74,Electronique,Tablette,FOU-005,65.97,85.16,1.73,1
+PRD-00156,Tablette 75,Electronique,Tablette,FOU-007,261.69,367.81,4.77,1
+PRD-00157,Tablette 76,Electronique,Tablette,FOU-001,355.54,460.92,3.11,1
+PRD-00158,Tablette 77,Electronique,Tablette,FOU-004,275.34,340.38,3.75,1
+PRD-00159,Tablette 78,Electronique,Tablette,FOU-002,43.89,58.82,2.25,1
+PRD-00160,Tablette 79,Electronique,Tablette,FOU-001,361.85,421.12,1.5,1
+PRD-00161,Tablette 80,Electronique,Tablette,FOU-003,62.5,81.83,0.89,1
+PRD-00162,Tablette 81,Electronique,Tablette,FOU-004,348.98,466.21,2.51,1
+PRD-00163,Ecouteurs 1,Electronique,Ecouteurs,FOU-008,96.71,129.72,1.31,0
+PRD-00164,Ecouteurs 2,Electronique,Ecouteurs,FOU-003,322.83,458.54,0.42,1
+PRD-00165,Ecouteurs 3,Electronique,Ecouteurs,FOU-007,395.12,489.85,3.47,1
+PRD-00166,Ecouteurs 4,Electronique,Ecouteurs,FOU-008,124.34,180.27,0.58,1
+PRD-00167,Ecouteurs 5,Electronique,Ecouteurs,FOU-005,146.79,181.84,0.16,1
+PRD-00168,Ecouteurs 6,Electronique,Ecouteurs,FOU-001,161.34,185.93,4.56,1
+PRD-00169,Ecouteurs 7,Electronique,Ecouteurs,FOU-004,333.97,474.53,3.05,1
+PRD-00170,Ecouteurs 8,Electronique,Ecouteurs,FOU-003,256.46,342.7,3.16,1
+PRD-00171,Ecouteurs 9,Electronique,Ecouteurs,FOU-008,260.3,323.47,0.22,1
+PRD-00172,Ecouteurs 10,Electronique,Ecouteurs,FOU-006,56.91,80.98,3.75,1
+PRD-00173,Ecouteurs 11,Electronique,Ecouteurs,FOU-006,57.2,75.04,2.68,1
+PRD-00174,Ecouteurs 12,Electronique,Ecouteurs,FOU-008,333.04,408.67,4.84,1
+PRD-00175,Ecouteurs 13,Electronique,Ecouteurs,FOU-008,348.81,485.29,4.82,1
+PRD-00176,Ecouteurs 14,Electronique,Ecouteurs,FOU-007,386.77,544.59,4.84,1
+PRD-00177,Ecouteurs 15,Electronique,Ecouteurs,FOU-001,149.48,207.36,1.36,1
+PRD-00178,Ecouteurs 16,Electronique,Ecouteurs,FOU-005,150.59,207.02,2.94,1
+PRD-00179,Ecouteurs 17,Electronique,Ecouteurs,FOU-004,376.42,445.12,2.38,1
+PRD-00180,Ecouteurs 18,Electronique,Ecouteurs,FOU-004,377.55,471.33,3.26,1
+PRD-00181,Ecouteurs 19,Electronique,Ecouteurs,FOU-007,188.39,256.27,0.63,0
+PRD-00182,Ecouteurs 20,Electronique,Ecouteurs,FOU-002,19.7,28.54,0.53,1
+PRD-00183,Ecouteurs 21,Electronique,Ecouteurs,FOU-007,58.59,75.35,2.96,1
+PRD-00184,Ecouteurs 22,Electronique,Ecouteurs,FOU-008,354.74,477.65,3.1,1
+PRD-00185,Ecouteurs 23,Electronique,Ecouteurs,FOU-004,115.5,156.74,2.24,1
+PRD-00186,Ecouteurs 24,Electronique,Ecouteurs,FOU-006,342.9,404.56,2.75,1
+PRD-00187,Ecouteurs 25,Electronique,Ecouteurs,FOU-004,146.68,186.2,4.84,1
+PRD-00188,Ecouteurs 26,Electronique,Ecouteurs,FOU-004,330.56,389.24,3.23,1
+PRD-00189,Ecouteurs 27,Electronique,Ecouteurs,FOU-004,13.44,18.63,4.94,1
+PRD-00190,Ecouteurs 28,Electronique,Ecouteurs,FOU-004,86.06,120.39,2.95,1
+PRD-00191,Ecouteurs 29,Electronique,Ecouteurs,FOU-001,97.03,134.13,1.42,1
+PRD-00192,Ecouteurs 30,Electronique,Ecouteurs,FOU-003,395.07,518.36,0.59,1
+PRD-00193,Ecouteurs 31,Electronique,Ecouteurs,FOU-004,57.06,71.75,2.96,0
+PRD-00194,Ecouteurs 32,Electronique,Ecouteurs,FOU-007,109.82,130.47,2.65,1
+PRD-00195,Ecouteurs 33,Electronique,Ecouteurs,FOU-002,193.12,267.16,2.29,1
+PRD-00196,Ecouteurs 34,Electronique,Ecouteurs,FOU-005,247.97,339.27,2.32,1
+PRD-00197,Ecouteurs 35,Electronique,Ecouteurs,FOU-007,29.03,37.56,2.16,1
+PRD-00198,Ecouteurs 36,Electronique,Ecouteurs,FOU-002,286.4,367.47,1.64,1
+PRD-00199,Ecouteurs 37,Electronique,Ecouteurs,FOU-006,54.85,73.35,1.94,1
+PRD-00200,Ecouteurs 38,Electronique,Ecouteurs,FOU-007,121.48,158.13,0.54,1
+PRD-00201,Ecouteurs 39,Electronique,Ecouteurs,FOU-004,341.85,459.88,2.18,1
+PRD-00202,Ecouteurs 40,Electronique,Ecouteurs,FOU-007,168.46,235.55,2.11,1
+PRD-00203,Ecouteurs 41,Electronique,Ecouteurs,FOU-006,173.57,234.24,4.77,1
+PRD-00204,Ecouteurs 42,Electronique,Ecouteurs,FOU-002,192.34,226.45,0.51,1
+PRD-00205,Ecouteurs 43,Electronique,Ecouteurs,FOU-001,296.82,413.63,2.95,1
+PRD-00206,Ecouteurs 44,Electronique,Ecouteurs,FOU-006,135.21,160.45,4.37,1
+PRD-00207,Ecouteurs 45,Electronique,Ecouteurs,FOU-001,172.06,245.14,4.84,1
+PRD-00208,Ecouteurs 46,Electronique,Ecouteurs,FOU-004,143.9,190.43,0.82,1
+PRD-00209,Ecouteurs 47,Electronique,Ecouteurs,FOU-006,339.67,426.3,0.62,1
+PRD-00210,Ecouteurs 48,Electronique,Ecouteurs,FOU-001,94.33,120.62,3.06,1
+PRD-00211,Ecouteurs 49,Electronique,Ecouteurs,FOU-005,278.92,323.18,3.53,1
+PRD-00212,Ecouteurs 50,Electronique,Ecouteurs,FOU-003,139.23,160.37,2.85,1
+PRD-00213,Ecouteurs 51,Electronique,Ecouteurs,FOU-001,61.04,81.79,0.5,1
+PRD-00214,Ecouteurs 52,Electronique,Ecouteurs,FOU-003,153.6,197.54,1.88,1
+PRD-00215,Ecouteurs 53,Electronique,Ecouteurs,FOU-002,311.85,411.73,4.42,1
+PRD-00216,Ecouteurs 54,Electronique,Ecouteurs,FOU-002,303.0,352.97,1.4,1
+PRD-00217,Ecouteurs 55,Electronique,Ecouteurs,FOU-005,196.84,252.47,1.12,1
+PRD-00218,Ecouteurs 56,Electronique,Ecouteurs,FOU-008,141.34,167.24,2.66,1
+PRD-00219,Ecouteurs 57,Electronique,Ecouteurs,FOU-001,92.1,133.12,0.09,1
+PRD-00220,Ecouteurs 58,Electronique,Ecouteurs,FOU-005,88.44,105.35,1.48,1
+PRD-00221,Ecouteurs 59,Electronique,Ecouteurs,FOU-003,201.47,257.72,1.93,1
+PRD-00222,Ecouteurs 60,Electronique,Ecouteurs,FOU-006,202.6,283.64,0.41,1
+PRD-00223,Ecouteurs 61,Electronique,Ecouteurs,FOU-002,21.71,25.09,4.32,1
+PRD-00224,Ecouteurs 62,Electronique,Ecouteurs,FOU-007,231.49,315.49,1.48,1
+PRD-00225,Ecouteurs 63,Electronique,Ecouteurs,FOU-008,386.65,464.58,4.17,1
+PRD-00226,Ecouteurs 64,Electronique,Ecouteurs,FOU-004,39.81,55.87,2.21,1
+PRD-00227,Ecouteurs 65,Electronique,Ecouteurs,FOU-006,36.07,50.9,1.15,1
+PRD-00228,Ecouteurs 66,Electronique,Ecouteurs,FOU-004,35.17,47.13,4.53,1
+PRD-00229,Ecouteurs 67,Electronique,Ecouteurs,FOU-003,292.31,407.97,1.22,1
+PRD-00230,Ecouteurs 68,Electronique,Ecouteurs,FOU-002,82.92,110.34,0.93,1
+PRD-00231,Ecouteurs 69,Electronique,Ecouteurs,FOU-008,200.18,275.51,3.42,1
+PRD-00232,Ecouteurs 70,Electronique,Ecouteurs,FOU-006,258.98,374.47,4.33,1
+PRD-00233,Ecouteurs 71,Electronique,Ecouteurs,FOU-008,64.63,75.65,3.18,1
+PRD-00234,Ecouteurs 72,Electronique,Ecouteurs,FOU-002,238.61,299.59,1.59,1
+PRD-00235,Ecouteurs 73,Electronique,Ecouteurs,FOU-002,27.47,38.44,3.24,1
+PRD-00236,Ecouteurs 74,Electronique,Ecouteurs,FOU-007,40.67,54.02,2.34,1
+PRD-00237,Ecouteurs 75,Electronique,Ecouteurs,FOU-008,317.77,450.84,4.55,1
+PRD-00238,Ecouteurs 76,Electronique,Ecouteurs,FOU-003,79.35,105.65,4.79,1
+PRD-00239,Ecouteurs 77,Electronique,Ecouteurs,FOU-002,325.33,455.86,2.55,1
+PRD-00240,Ecouteurs 78,Electronique,Ecouteurs,FOU-008,102.86,131.8,2.64,1
+PRD-00241,Ecouteurs 79,Electronique,Ecouteurs,FOU-007,148.74,212.01,2.07,1
+PRD-00242,Ecouteurs 80,Electronique,Ecouteurs,FOU-006,241.16,334.43,0.38,1
+PRD-00243,Ecouteurs 81,Electronique,Ecouteurs,FOU-003,272.96,337.17,1.7,1
+PRD-00244,Montre connectee 1,Electronique,Montre connectee,FOU-007,60.86,76.38,0.69,1
+PRD-00245,Montre connectee 2,Electronique,Montre connectee,FOU-006,38.46,50.68,4.08,1
+PRD-00246,Montre connectee 3,Electronique,Montre connectee,FOU-002,332.44,455.99,3.25,1
+PRD-00247,Montre connectee 4,Electronique,Montre connectee,FOU-003,147.92,186.2,4.76,1
+PRD-00248,Montre connectee 5,Electronique,Montre connectee,FOU-003,307.63,371.49,0.82,1
+PRD-00249,Montre connectee 6,Electronique,Montre connectee,FOU-001,316.31,411.93,3.33,1
+PRD-00250,Montre connectee 7,Electronique,Montre connectee,FOU-003,249.12,331.12,0.85,1
+PRD-00251,Montre connectee 8,Electronique,Montre connectee,FOU-003,309.58,431.16,3.62,0
+PRD-00252,Montre connectee 9,Electronique,Montre connectee,FOU-008,148.9,203.38,3.07,1
+PRD-00253,Montre connectee 10,Electronique,Montre connectee,FOU-004,314.6,383.88,1.58,1
+PRD-00254,Montre connectee 11,Electronique,Montre connectee,FOU-006,190.26,266.47,3.41,1
+PRD-00255,Montre connectee 12,Electronique,Montre connectee,FOU-007,179.04,247.22,2.54,1
+PRD-00256,Montre connectee 13,Electronique,Montre connectee,FOU-003,69.01,83.5,4.37,1
+PRD-00257,Montre connectee 14,Electronique,Montre connectee,FOU-002,194.83,245.75,3.57,1
+PRD-00258,Montre connectee 15,Electronique,Montre connectee,FOU-003,54.25,63.75,1.4,1
+PRD-00259,Montre connectee 16,Electronique,Montre connectee,FOU-004,63.2,80.97,4.09,1
+PRD-00260,Montre connectee 17,Electronique,Montre connectee,FOU-007,372.54,474.79,2.53,1
+PRD-00261,Montre connectee 18,Electronique,Montre connectee,FOU-001,397.84,502.26,1.63,1
+PRD-00262,Montre connectee 19,Electronique,Montre connectee,FOU-003,287.31,359.31,0.73,1
+PRD-00263,Montre connectee 20,Electronique,Montre connectee,FOU-003,332.76,452.16,3.81,1
+PRD-00264,Montre connectee 21,Electronique,Montre connectee,FOU-001,248.06,352.68,1.32,1
+PRD-00265,Montre connectee 22,Electronique,Montre connectee,FOU-007,221.78,303.43,0.6,1
+PRD-00266,Montre connectee 23,Electronique,Montre connectee,FOU-007,123.95,144.32,3.21,1
+PRD-00267,Montre connectee 24,Electronique,Montre connectee,FOU-008,29.81,41.76,3.0,0
+PRD-00268,Montre connectee 25,Electronique,Montre connectee,FOU-003,208.57,254.99,1.49,0
+PRD-00269,Montre connectee 26,Electronique,Montre connectee,FOU-003,144.36,190.73,3.34,1
+PRD-00270,Montre connectee 27,Electronique,Montre connectee,FOU-001,389.99,456.41,1.98,1
+PRD-00271,Montre connectee 28,Electronique,Montre connectee,FOU-005,256.09,369.87,3.75,1
+PRD-00272,Montre connectee 29,Electronique,Montre connectee,FOU-002,31.69,38.74,3.87,1
+PRD-00273,Montre connectee 30,Electronique,Montre connectee,FOU-006,136.34,158.6,4.08,1
+PRD-00274,Montre connectee 31,Electronique,Montre connectee,FOU-008,312.76,403.27,3.18,1
+PRD-00275,Montre connectee 32,Electronique,Montre connectee,FOU-008,29.92,41.38,0.23,1
+PRD-00276,Montre connectee 33,Electronique,Montre connectee,FOU-006,317.49,449.48,4.67,1
+PRD-00277,Montre connectee 34,Electronique,Montre connectee,FOU-005,395.7,519.52,0.23,1
+PRD-00278,Montre connectee 35,Electronique,Montre connectee,FOU-001,118.01,166.23,4.34,1
+PRD-00279,Montre connectee 36,Electronique,Montre connectee,FOU-007,54.17,68.28,3.73,1
+PRD-00280,Montre connectee 37,Electronique,Montre connectee,FOU-008,157.72,227.45,3.48,1
+PRD-00281,Montre connectee 38,Electronique,Montre connectee,FOU-002,319.93,393.52,3.65,1
+PRD-00282,Montre connectee 39,Electronique,Montre connectee,FOU-005,242.97,339.36,1.64,1
+PRD-00283,Montre connectee 40,Electronique,Montre connectee,FOU-007,266.06,330.43,0.87,1
+PRD-00284,Montre connectee 41,Electronique,Montre connectee,FOU-006,181.62,248.46,3.09,1
+PRD-00285,Montre connectee 42,Electronique,Montre connectee,FOU-001,257.59,357.39,0.42,1
+PRD-00286,Montre connectee 43,Electronique,Montre connectee,FOU-003,148.51,206.48,4.77,1
+PRD-00287,Montre connectee 44,Electronique,Montre connectee,FOU-001,244.99,339.16,0.67,1
+PRD-00288,Montre connectee 45,Electronique,Montre connectee,FOU-001,259.84,327.05,3.05,1
+PRD-00289,Montre connectee 46,Electronique,Montre connectee,FOU-002,379.79,479.14,2.89,1
+PRD-00290,Montre connectee 47,Electronique,Montre connectee,FOU-004,162.22,218.16,4.8,0
+PRD-00291,Montre connectee 48,Electronique,Montre connectee,FOU-002,78.49,102.45,1.35,1
+PRD-00292,Montre connectee 49,Electronique,Montre connectee,FOU-005,181.28,262.66,3.49,1
+PRD-00293,Montre connectee 50,Electronique,Montre connectee,FOU-002,84.07,100.1,2.29,1
+PRD-00294,Montre connectee 51,Electronique,Montre connectee,FOU-006,180.82,212.71,3.36,1
+PRD-00295,Montre connectee 52,Electronique,Montre connectee,FOU-005,222.25,274.95,4.26,1
+PRD-00296,Montre connectee 53,Electronique,Montre connectee,FOU-006,371.29,498.01,2.57,1
+PRD-00297,Montre connectee 54,Electronique,Montre connectee,FOU-008,84.39,100.56,0.18,1
+PRD-00298,Montre connectee 55,Electronique,Montre connectee,FOU-003,150.72,209.67,3.08,1
+PRD-00299,Montre connectee 56,Electronique,Montre connectee,FOU-008,127.17,184.38,2.65,1
+PRD-00300,Montre connectee 57,Electronique,Montre connectee,FOU-006,330.22,387.06,3.23,1
+PRD-00301,Montre connectee 58,Electronique,Montre connectee,FOU-003,273.64,342.97,3.85,1
+PRD-00302,Montre connectee 59,Electronique,Montre connectee,FOU-002,203.63,287.21,2.61,1
+PRD-00303,Montre connectee 60,Electronique,Montre connectee,FOU-004,68.98,98.67,1.76,1
+PRD-00304,Montre connectee 61,Electronique,Montre connectee,FOU-005,358.5,503.26,1.02,1
+PRD-00305,Montre connectee 62,Electronique,Montre connectee,FOU-002,113.41,151.69,2.54,1
+PRD-00306,Montre connectee 63,Electronique,Montre connectee,FOU-006,376.93,450.91,4.22,1
+PRD-00307,Montre connectee 64,Electronique,Montre connectee,FOU-001,330.97,383.43,4.75,1
+PRD-00308,Montre connectee 65,Electronique,Montre connectee,FOU-007,109.54,132.9,3.11,0
+PRD-00309,Montre connectee 66,Electronique,Montre connectee,FOU-005,356.15,467.86,2.44,1
+PRD-00310,Montre connectee 67,Electronique,Montre connectee,FOU-002,275.57,341.49,3.46,1
+PRD-00311,Montre connectee 68,Electronique,Montre connectee,FOU-006,169.17,218.12,3.05,1
+PRD-00312,Montre connectee 69,Electronique,Montre connectee,FOU-006,288.75,395.66,4.88,1
+PRD-00313,Montre connectee 70,Electronique,Montre connectee,FOU-006,151.36,199.57,1.25,1
+PRD-00314,Montre connectee 71,Electronique,Montre connectee,FOU-001,182.59,217.7,1.49,1
+PRD-00315,Montre connectee 72,Electronique,Montre connectee,FOU-003,248.07,303.76,4.08,1
+PRD-00316,Montre connectee 73,Electronique,Montre connectee,FOU-003,289.85,349.83,2.52,1
+PRD-00317,Montre connectee 74,Electronique,Montre connectee,FOU-001,202.01,251.01,0.5,1
+PRD-00318,Montre connectee 75,Electronique,Montre connectee,FOU-006,185.61,226.86,0.29,1
+PRD-00319,Montre connectee 76,Electronique,Montre connectee,FOU-008,241.02,338.12,1.46,0
+PRD-00320,Montre connectee 77,Electronique,Montre connectee,FOU-005,47.46,56.49,3.65,1
+PRD-00321,Montre connectee 78,Electronique,Montre connectee,FOU-004,149.55,189.95,1.84,1
+PRD-00322,Montre connectee 79,Electronique,Montre connectee,FOU-005,157.61,202.55,4.14,1
+PRD-00323,Montre connectee 80,Electronique,Montre connectee,FOU-002,246.36,292.82,2.0,1
+PRD-00324,Montre connectee 81,Electronique,Montre connectee,FOU-003,138.94,198.92,1.04,1
+PRD-00325,Enceinte BT 1,Electronique,Enceinte BT,FOU-003,202.53,235.66,3.58,1
+PRD-00326,Enceinte BT 2,Electronique,Enceinte BT,FOU-003,210.14,251.05,1.67,1
+PRD-00327,Enceinte BT 3,Electronique,Enceinte BT,FOU-005,69.19,100.13,2.99,1
+PRD-00328,Enceinte BT 4,Electronique,Enceinte BT,FOU-005,206.34,267.61,2.4,0
+PRD-00329,Enceinte BT 5,Electronique,Enceinte BT,FOU-007,135.84,160.68,2.94,1
+PRD-00330,Enceinte BT 6,Electronique,Enceinte BT,FOU-001,291.5,395.39,3.0,1
+PRD-00331,Enceinte BT 7,Electronique,Enceinte BT,FOU-004,263.96,380.53,3.62,1
+PRD-00332,Enceinte BT 8,Electronique,Enceinte BT,FOU-007,72.35,96.86,0.78,1
+PRD-00333,Enceinte BT 9,Electronique,Enceinte BT,FOU-002,17.47,25.06,0.99,1
+PRD-00334,Enceinte BT 10,Electronique,Enceinte BT,FOU-004,170.42,217.1,2.08,1
+PRD-00335,Enceinte BT 11,Electronique,Enceinte BT,FOU-001,368.61,520.42,3.54,1
+PRD-00336,Enceinte BT 12,Electronique,Enceinte BT,FOU-008,226.55,328.37,2.65,1
+PRD-00337,Enceinte BT 13,Electronique,Enceinte BT,FOU-006,73.41,104.51,2.75,1
+PRD-00338,Enceinte BT 14,Electronique,Enceinte BT,FOU-005,347.72,470.89,3.07,1
+PRD-00339,Enceinte BT 15,Electronique,Enceinte BT,FOU-004,102.38,134.88,4.71,1
+PRD-00340,Enceinte BT 16,Electronique,Enceinte BT,FOU-008,309.61,421.52,1.62,1
+PRD-00341,Enceinte BT 17,Electronique,Enceinte BT,FOU-005,373.81,519.08,1.47,1
+PRD-00342,Enceinte BT 18,Electronique,Enceinte BT,FOU-007,219.56,311.5,4.1,1
+PRD-00343,Enceinte BT 19,Electronique,Enceinte BT,FOU-005,322.82,399.37,4.78,1
+PRD-00344,Enceinte BT 20,Electronique,Enceinte BT,FOU-008,369.98,498.29,1.11,1
+PRD-00345,Enceinte BT 21,Electronique,Enceinte BT,FOU-005,112.1,147.82,0.73,1
+PRD-00346,Enceinte BT 22,Electronique,Enceinte BT,FOU-004,236.8,289.54,3.21,1
+PRD-00347,Enceinte BT 23,Electronique,Enceinte BT,FOU-002,168.25,229.7,3.42,1
+PRD-00348,Enceinte BT 24,Electronique,Enceinte BT,FOU-003,385.98,557.11,2.06,1
+PRD-00349,Enceinte BT 25,Electronique,Enceinte BT,FOU-004,351.97,455.18,3.79,1
+PRD-00350,Enceinte BT 26,Electronique,Enceinte BT,FOU-002,117.74,137.49,3.28,1
+PRD-00351,Enceinte BT 27,Electronique,Enceinte BT,FOU-001,296.78,417.01,4.57,1
+PRD-00352,Enceinte BT 28,Electronique,Enceinte BT,FOU-001,353.49,425.16,4.99,1
+PRD-00353,Enceinte BT 29,Electronique,Enceinte BT,FOU-005,200.68,287.17,4.39,0
+PRD-00354,Enceinte BT 30,Electronique,Enceinte BT,FOU-006,229.34,271.12,1.46,1
+PRD-00355,Enceinte BT 31,Electronique,Enceinte BT,FOU-003,219.6,285.08,4.26,1
+PRD-00356,Enceinte BT 32,Electronique,Enceinte BT,FOU-003,81.16,96.08,3.67,1
+PRD-00357,Enceinte BT 33,Electronique,Enceinte BT,FOU-006,288.85,333.4,3.96,1
+PRD-00358,Enceinte BT 34,Electronique,Enceinte BT,FOU-007,304.13,365.76,4.14,1
+PRD-00359,Enceinte BT 35,Electronique,Enceinte BT,FOU-003,39.26,53.03,4.91,1
+PRD-00360,Enceinte BT 36,Electronique,Enceinte BT,FOU-007,374.65,431.62,1.22,1
+PRD-00361,Enceinte BT 37,Electronique,Enceinte BT,FOU-001,381.84,473.7,1.34,1
+PRD-00362,Enceinte BT 38,Electronique,Enceinte BT,FOU-008,98.34,132.79,1.57,1
+PRD-00363,Enceinte BT 39,Electronique,Enceinte BT,FOU-005,203.5,288.67,3.47,1
+PRD-00364,Enceinte BT 40,Electronique,Enceinte BT,FOU-004,376.55,474.55,1.13,1
+PRD-00365,Enceinte BT 41,Electronique,Enceinte BT,FOU-006,65.51,90.03,2.11,1
+PRD-00366,Enceinte BT 42,Electronique,Enceinte BT,FOU-004,190.98,250.42,3.82,1
+PRD-00367,Enceinte BT 43,Electronique,Enceinte BT,FOU-008,240.35,333.18,2.66,1
+PRD-00368,Enceinte BT 44,Electronique,Enceinte BT,FOU-004,367.31,434.77,2.88,1
+PRD-00369,Enceinte BT 45,Electronique,Enceinte BT,FOU-002,134.61,175.81,3.42,1
+PRD-00370,Enceinte BT 46,Electronique,Enceinte BT,FOU-008,198.09,281.22,4.05,1
+PRD-00371,Enceinte BT 47,Electronique,Enceinte BT,FOU-001,207.73,267.36,2.82,1
+PRD-00372,Enceinte BT 48,Electronique,Enceinte BT,FOU-005,126.73,146.57,4.09,1
+PRD-00373,Enceinte BT 49,Electronique,Enceinte BT,FOU-006,233.43,271.62,3.52,1
+PRD-00374,Enceinte BT 50,Electronique,Enceinte BT,FOU-008,28.8,40.85,0.21,1
+PRD-00375,Enceinte BT 51,Electronique,Enceinte BT,FOU-007,308.74,425.98,1.9,1
+PRD-00376,Enceinte BT 52,Electronique,Enceinte BT,FOU-007,182.17,259.62,1.91,1
+PRD-00377,Enceinte BT 53,Electronique,Enceinte BT,FOU-006,266.41,349.47,0.64,1
+PRD-00378,Enceinte BT 54,Electronique,Enceinte BT,FOU-004,160.26,190.42,4.18,1
+PRD-00379,Enceinte BT 55,Electronique,Enceinte BT,FOU-007,391.5,504.6,2.68,1
+PRD-00380,Enceinte BT 56,Electronique,Enceinte BT,FOU-005,102.77,128.86,0.98,1
+PRD-00381,Enceinte BT 57,Electronique,Enceinte BT,FOU-007,307.37,356.45,3.09,1
+PRD-00382,Enceinte BT 58,Electronique,Enceinte BT,FOU-002,356.17,435.31,0.55,0
+PRD-00383,Enceinte BT 59,Electronique,Enceinte BT,FOU-001,241.13,328.17,1.26,0
+PRD-00384,Enceinte BT 60,Electronique,Enceinte BT,FOU-001,178.39,234.03,0.74,1
+PRD-00385,Enceinte BT 61,Electronique,Enceinte BT,FOU-006,97.49,138.92,2.91,1
+PRD-00386,Enceinte BT 62,Electronique,Enceinte BT,FOU-003,328.26,400.83,4.93,1
+PRD-00387,Enceinte BT 63,Electronique,Enceinte BT,FOU-003,168.36,207.51,3.15,1
+PRD-00388,Enceinte BT 64,Electronique,Enceinte BT,FOU-007,200.77,289.45,3.94,1
+PRD-00389,Enceinte BT 65,Electronique,Enceinte BT,FOU-007,169.45,202.45,0.96,1
+PRD-00390,Enceinte BT 66,Electronique,Enceinte BT,FOU-003,100.18,121.98,4.04,1
+PRD-00391,Enceinte BT 67,Electronique,Enceinte BT,FOU-003,227.14,327.16,1.97,1
+PRD-00392,Enceinte BT 68,Electronique,Enceinte BT,FOU-008,135.45,158.98,4.24,1
+PRD-00393,Enceinte BT 69,Electronique,Enceinte BT,FOU-005,291.21,351.53,1.92,1
+PRD-00394,Enceinte BT 70,Electronique,Enceinte BT,FOU-004,20.62,24.16,2.42,1
+PRD-00395,Enceinte BT 71,Electronique,Enceinte BT,FOU-001,136.52,196.19,1.1,1
+PRD-00396,Enceinte BT 72,Electronique,Enceinte BT,FOU-008,297.88,409.31,4.58,1
+PRD-00397,Enceinte BT 73,Electronique,Enceinte BT,FOU-004,282.99,359.11,2.78,1
+PRD-00398,Enceinte BT 74,Electronique,Enceinte BT,FOU-006,155.36,203.54,1.58,1
+PRD-00399,Enceinte BT 75,Electronique,Enceinte BT,FOU-008,353.71,456.22,3.82,1
+PRD-00400,Enceinte BT 76,Electronique,Enceinte BT,FOU-001,85.24,106.03,2.83,1
+PRD-00401,Enceinte BT 77,Electronique,Enceinte BT,FOU-007,62.64,76.94,1.51,1
+PRD-00402,Enceinte BT 78,Electronique,Enceinte BT,FOU-004,95.86,126.63,2.52,1
+PRD-00403,Enceinte BT 79,Electronique,Enceinte BT,FOU-008,275.51,338.11,4.83,1
+PRD-00404,Enceinte BT 80,Electronique,Enceinte BT,FOU-006,198.79,238.64,0.89,1
+PRD-00405,Enceinte BT 81,Electronique,Enceinte BT,FOU-001,197.88,281.99,2.64,1
+PRD-00406,Aspirateur robot 1,Maison,Aspirateur robot,FOU-001,34.36,47.95,3.83,1
+PRD-00407,Aspirateur robot 2,Maison,Aspirateur robot,FOU-003,337.81,411.94,0.1,1
+PRD-00408,Aspirateur robot 3,Maison,Aspirateur robot,FOU-008,152.41,203.52,3.31,0
+PRD-00409,Aspirateur robot 4,Maison,Aspirateur robot,FOU-001,215.22,274.06,2.67,1
+PRD-00410,Aspirateur robot 5,Maison,Aspirateur robot,FOU-007,391.1,451.78,4.04,1
+PRD-00411,Aspirateur robot 6,Maison,Aspirateur robot,FOU-003,47.27,55.73,1.24,1
+PRD-00412,Aspirateur robot 7,Maison,Aspirateur robot,FOU-007,104.71,131.55,0.44,1
+PRD-00413,Aspirateur robot 8,Maison,Aspirateur robot,FOU-004,186.3,227.84,1.53,1
+PRD-00414,Aspirateur robot 9,Maison,Aspirateur robot,FOU-001,36.84,53.33,0.51,1
+PRD-00415,Aspirateur robot 10,Maison,Aspirateur robot,FOU-001,223.32,260.58,3.53,1
+PRD-00416,Aspirateur robot 11,Maison,Aspirateur robot,FOU-006,338.91,455.32,2.85,1
+PRD-00417,Aspirateur robot 12,Maison,Aspirateur robot,FOU-001,42.67,55.83,1.19,1
+PRD-00418,Aspirateur robot 13,Maison,Aspirateur robot,FOU-005,278.45,367.56,0.28,1
+PRD-00419,Aspirateur robot 14,Maison,Aspirateur robot,FOU-001,370.61,526.19,0.94,1
+PRD-00420,Aspirateur robot 15,Maison,Aspirateur robot,FOU-003,11.18,13.55,3.77,1
+PRD-00421,Aspirateur robot 16,Maison,Aspirateur robot,FOU-003,162.33,190.43,2.84,1
+PRD-00422,Aspirateur robot 17,Maison,Aspirateur robot,FOU-006,340.53,460.77,1.95,1
+PRD-00423,Aspirateur robot 18,Maison,Aspirateur robot,FOU-002,317.25,430.44,2.53,1
+PRD-00424,Aspirateur robot 19,Maison,Aspirateur robot,FOU-002,26.21,33.58,1.74,1
+PRD-00425,Aspirateur robot 20,Maison,Aspirateur robot,FOU-006,382.17,484.98,0.2,1
+PRD-00426,Aspirateur robot 21,Maison,Aspirateur robot,FOU-006,397.07,515.07,2.79,1
+PRD-00427,Aspirateur robot 22,Maison,Aspirateur robot,FOU-007,78.37,103.9,0.47,1
+PRD-00428,Aspirateur robot 23,Maison,Aspirateur robot,FOU-002,320.23,436.77,1.38,1
+PRD-00429,Aspirateur robot 24,Maison,Aspirateur robot,FOU-007,314.64,376.4,1.62,1
+PRD-00430,Aspirateur robot 25,Maison,Aspirateur robot,FOU-006,7.05,8.76,3.82,1
+PRD-00431,Aspirateur robot 26,Maison,Aspirateur robot,FOU-007,39.48,50.51,0.56,1
+PRD-00432,Aspirateur robot 27,Maison,Aspirateur robot,FOU-006,223.92,297.61,4.33,0
+PRD-00433,Aspirateur robot 28,Maison,Aspirateur robot,FOU-004,168.45,233.09,2.88,1
+PRD-00434,Aspirateur robot 29,Maison,Aspirateur robot,FOU-005,155.39,185.17,1.38,1
+PRD-00435,Aspirateur robot 30,Maison,Aspirateur robot,FOU-005,71.05,87.59,2.45,1
+PRD-00436,Aspirateur robot 31,Maison,Aspirateur robot,FOU-008,104.42,127.81,2.99,1
+PRD-00437,Aspirateur robot 32,Maison,Aspirateur robot,FOU-007,47.25,58.66,1.69,1
+PRD-00438,Aspirateur robot 33,Maison,Aspirateur robot,FOU-006,322.61,402.9,2.18,1
+PRD-00439,Aspirateur robot 34,Maison,Aspirateur robot,FOU-005,262.16,348.23,1.64,1
+PRD-00440,Aspirateur robot 35,Maison,Aspirateur robot,FOU-007,84.34,104.94,4.85,1
+PRD-00441,Aspirateur robot 36,Maison,Aspirateur robot,FOU-004,279.51,362.61,1.66,1
+PRD-00442,Aspirateur robot 37,Maison,Aspirateur robot,FOU-004,315.42,397.27,2.98,1
+PRD-00443,Aspirateur robot 38,Maison,Aspirateur robot,FOU-008,274.28,360.69,4.72,1
+PRD-00444,Aspirateur robot 39,Maison,Aspirateur robot,FOU-002,320.09,447.93,4.1,1
+PRD-00445,Aspirateur robot 40,Maison,Aspirateur robot,FOU-005,166.61,216.56,1.25,1
+PRD-00446,Aspirateur robot 41,Maison,Aspirateur robot,FOU-002,287.52,398.71,2.27,1
+PRD-00447,Aspirateur robot 42,Maison,Aspirateur robot,FOU-007,234.99,307.91,2.74,1
+PRD-00448,Aspirateur robot 43,Maison,Aspirateur robot,FOU-002,147.01,208.56,0.59,1
+PRD-00449,Aspirateur robot 44,Maison,Aspirateur robot,FOU-001,267.55,321.03,2.84,1
+PRD-00450,Aspirateur robot 45,Maison,Aspirateur robot,FOU-006,260.46,375.07,4.83,1
+PRD-00451,Aspirateur robot 46,Maison,Aspirateur robot,FOU-004,9.17,11.26,2.26,1
+PRD-00452,Aspirateur robot 47,Maison,Aspirateur robot,FOU-003,310.08,411.34,1.76,0
+PRD-00453,Aspirateur robot 48,Maison,Aspirateur robot,FOU-002,46.3,59.02,0.62,1
+PRD-00454,Aspirateur robot 49,Maison,Aspirateur robot,FOU-008,60.96,75.81,3.93,1
+PRD-00455,Aspirateur robot 50,Maison,Aspirateur robot,FOU-008,142.58,168.14,1.63,1
+PRD-00456,Aspirateur robot 51,Maison,Aspirateur robot,FOU-006,325.02,384.99,3.26,1
+PRD-00457,Aspirateur robot 52,Maison,Aspirateur robot,FOU-004,69.92,101.05,2.6,1
+PRD-00458,Aspirateur robot 53,Maison,Aspirateur robot,FOU-008,135.74,173.46,1.2,1
+PRD-00459,Aspirateur robot 54,Maison,Aspirateur robot,FOU-007,77.86,104.5,2.01,1
+PRD-00460,Aspirateur robot 55,Maison,Aspirateur robot,FOU-007,353.82,454.61,1.97,1
+PRD-00461,Aspirateur robot 56,Maison,Aspirateur robot,FOU-002,86.28,118.7,2.91,1
+PRD-00462,Aspirateur robot 57,Maison,Aspirateur robot,FOU-004,217.07,273.45,2.31,1
+PRD-00463,Aspirateur robot 58,Maison,Aspirateur robot,FOU-006,345.74,452.34,3.01,1
+PRD-00464,Aspirateur robot 59,Maison,Aspirateur robot,FOU-008,236.87,297.12,3.11,1
+PRD-00465,Aspirateur robot 60,Maison,Aspirateur robot,FOU-002,283.87,351.78,3.38,1
+PRD-00466,Aspirateur robot 61,Maison,Aspirateur robot,FOU-006,99.24,117.61,3.48,1
+PRD-00467,Aspirateur robot 62,Maison,Aspirateur robot,FOU-007,170.2,202.77,2.14,1
+PRD-00468,Aspirateur robot 63,Maison,Aspirateur robot,FOU-003,217.26,309.76,2.8,1
+PRD-00469,Aspirateur robot 64,Maison,Aspirateur robot,FOU-008,60.42,75.19,3.12,1
+PRD-00470,Aspirateur robot 65,Maison,Aspirateur robot,FOU-004,380.98,493.51,4.09,1
+PRD-00471,Aspirateur robot 66,Maison,Aspirateur robot,FOU-008,204.65,265.74,2.11,1
+PRD-00472,Aspirateur robot 67,Maison,Aspirateur robot,FOU-001,198.04,232.66,3.99,1
+PRD-00473,Aspirateur robot 68,Maison,Aspirateur robot,FOU-005,17.91,21.8,0.88,1
+PRD-00474,Aspirateur robot 69,Maison,Aspirateur robot,FOU-002,298.29,411.57,2.88,1
+PRD-00475,Aspirateur robot 70,Maison,Aspirateur robot,FOU-001,219.53,317.72,3.81,1
+PRD-00476,Aspirateur robot 71,Maison,Aspirateur robot,FOU-004,91.32,116.67,1.52,1
+PRD-00477,Aspirateur robot 72,Maison,Aspirateur robot,FOU-002,182.64,229.14,2.22,1
+PRD-00478,Aspirateur robot 73,Maison,Aspirateur robot,FOU-006,311.37,380.21,4.31,1
+PRD-00479,Aspirateur robot 74,Maison,Aspirateur robot,FOU-004,174.13,232.44,4.08,1
+PRD-00480,Aspirateur robot 75,Maison,Aspirateur robot,FOU-003,230.18,301.46,1.65,1
+PRD-00481,Aspirateur robot 76,Maison,Aspirateur robot,FOU-002,119.29,146.75,0.72,1
+PRD-00482,Aspirateur robot 77,Maison,Aspirateur robot,FOU-005,167.58,195.7,4.34,1
+PRD-00483,Aspirateur robot 78,Maison,Aspirateur robot,FOU-006,347.1,425.16,4.15,1
+PRD-00484,Aspirateur robot 79,Maison,Aspirateur robot,FOU-005,272.11,352.88,3.16,1
+PRD-00485,Aspirateur robot 80,Maison,Aspirateur robot,FOU-002,34.83,48.36,2.04,1
+PRD-00486,Aspirateur robot 81,Maison,Aspirateur robot,FOU-008,279.41,394.86,4.75,1
+PRD-00487,Thermostat 1,Maison,Thermostat,FOU-002,5.98,8.27,3.67,1
+PRD-00488,Thermostat 2,Maison,Thermostat,FOU-002,267.34,336.17,3.99,1
+PRD-00489,Thermostat 3,Maison,Thermostat,FOU-008,387.41,541.39,1.38,1
+PRD-00490,Thermostat 4,Maison,Thermostat,FOU-008,138.41,183.17,3.95,1
+PRD-00491,Thermostat 5,Maison,Thermostat,FOU-008,306.09,356.22,0.13,1
+PRD-00492,Thermostat 6,Maison,Thermostat,FOU-007,67.4,86.74,1.05,1
+PRD-00493,Thermostat 7,Maison,Thermostat,FOU-003,57.11,76.81,4.38,1
+PRD-00494,Thermostat 8,Maison,Thermostat,FOU-002,41.87,52.68,1.89,1
+PRD-00495,Thermostat 9,Maison,Thermostat,FOU-005,70.38,89.31,3.64,1
+PRD-00496,Thermostat 10,Maison,Thermostat,FOU-002,174.55,205.51,0.06,1
+PRD-00497,Thermostat 11,Maison,Thermostat,FOU-008,57.42,69.93,0.1,1
+PRD-00498,Thermostat 12,Maison,Thermostat,FOU-007,327.76,474.09,3.49,1
+PRD-00499,Thermostat 13,Maison,Thermostat,FOU-002,95.43,112.3,0.56,1
+PRD-00500,Thermostat 14,Maison,Thermostat,FOU-003,123.21,155.84,3.23,1
+PRD-00501,Thermostat 15,Maison,Thermostat,FOU-003,32.02,42.23,2.23,1
+PRD-00502,Thermostat 16,Maison,Thermostat,FOU-007,253.09,302.55,3.1,1
+PRD-00503,Thermostat 17,Maison,Thermostat,FOU-003,90.81,128.86,3.77,1
+PRD-00504,Thermostat 18,Maison,Thermostat,FOU-006,156.69,225.47,3.97,1
+PRD-00505,Thermostat 19,Maison,Thermostat,FOU-005,259.63,317.9,3.91,1
+PRD-00506,Thermostat 20,Maison,Thermostat,FOU-005,339.92,458.05,1.07,1
+PRD-00507,Thermostat 21,Maison,Thermostat,FOU-001,79.52,100.79,3.93,1
+PRD-00508,Thermostat 22,Maison,Thermostat,FOU-004,99.54,125.99,2.52,1
+PRD-00509,Thermostat 23,Maison,Thermostat,FOU-006,213.67,308.39,4.67,1
+PRD-00510,Thermostat 24,Maison,Thermostat,FOU-006,345.02,455.6,2.75,1
+PRD-00511,Thermostat 25,Maison,Thermostat,FOU-002,191.05,276.3,0.13,1
+PRD-00512,Thermostat 26,Maison,Thermostat,FOU-001,108.56,126.14,4.75,1
+PRD-00513,Thermostat 27,Maison,Thermostat,FOU-007,118.16,161.15,2.15,1
+PRD-00514,Thermostat 28,Maison,Thermostat,FOU-003,258.01,338.33,1.42,1
+PRD-00515,Thermostat 29,Maison,Thermostat,FOU-003,206.97,250.63,2.71,1
+PRD-00516,Thermostat 30,Maison,Thermostat,FOU-002,255.55,357.86,1.59,1
+PRD-00517,Thermostat 31,Maison,Thermostat,FOU-004,381.6,466.16,0.48,1
+PRD-00518,Thermostat 32,Maison,Thermostat,FOU-005,184.08,245.31,3.35,1
+PRD-00519,Thermostat 33,Maison,Thermostat,FOU-003,74.38,85.82,3.52,1
+PRD-00520,Thermostat 34,Maison,Thermostat,FOU-005,381.44,498.5,0.88,1
+PRD-00521,Thermostat 35,Maison,Thermostat,FOU-002,313.54,385.85,3.87,0
+PRD-00522,Thermostat 36,Maison,Thermostat,FOU-002,323.81,398.8,1.35,1
+PRD-00523,Thermostat 37,Maison,Thermostat,FOU-006,252.88,328.45,0.32,1
+PRD-00524,Thermostat 38,Maison,Thermostat,FOU-002,70.92,84.9,4.48,1
+PRD-00525,Thermostat 39,Maison,Thermostat,FOU-001,50.56,69.38,0.27,1
+PRD-00526,Thermostat 40,Maison,Thermostat,FOU-007,101.6,131.22,4.61,1
+PRD-00527,Thermostat 41,Maison,Thermostat,FOU-007,384.34,446.07,1.16,1
+PRD-00528,Thermostat 42,Maison,Thermostat,FOU-002,366.76,456.98,2.88,1
+PRD-00529,Thermostat 43,Maison,Thermostat,FOU-004,270.96,315.89,4.03,1
+PRD-00530,Thermostat 44,Maison,Thermostat,FOU-008,381.86,447.04,4.34,1
+PRD-00531,Thermostat 45,Maison,Thermostat,FOU-008,127.73,150.2,0.09,1
+PRD-00532,Thermostat 46,Maison,Thermostat,FOU-004,227.7,282.62,2.35,1
+PRD-00533,Thermostat 47,Maison,Thermostat,FOU-004,199.88,276.19,3.68,1
+PRD-00534,Thermostat 48,Maison,Thermostat,FOU-007,319.41,381.75,0.17,1
+PRD-00535,Thermostat 49,Maison,Thermostat,FOU-001,256.2,347.93,4.76,0
+PRD-00536,Thermostat 50,Maison,Thermostat,FOU-005,264.64,371.74,0.56,1
+PRD-00537,Thermostat 51,Maison,Thermostat,FOU-001,99.08,128.57,4.86,1
+PRD-00538,Thermostat 52,Maison,Thermostat,FOU-004,115.53,134.38,4.49,1
+PRD-00539,Thermostat 53,Maison,Thermostat,FOU-002,281.83,355.6,2.92,1
+PRD-00540,Thermostat 54,Maison,Thermostat,FOU-001,256.7,325.57,2.2,1
+PRD-00541,Thermostat 55,Maison,Thermostat,FOU-006,98.52,121.01,4.63,1
+PRD-00542,Thermostat 56,Maison,Thermostat,FOU-008,333.6,416.29,1.4,1
+PRD-00543,Thermostat 57,Maison,Thermostat,FOU-002,85.07,117.74,0.82,1
+PRD-00544,Thermostat 58,Maison,Thermostat,FOU-006,189.09,240.51,4.82,1
+PRD-00545,Thermostat 59,Maison,Thermostat,FOU-002,126.78,155.88,0.5,1
+PRD-00546,Thermostat 60,Maison,Thermostat,FOU-001,125.16,170.39,1.11,1
+PRD-00547,Thermostat 61,Maison,Thermostat,FOU-006,63.59,86.7,2.01,0
+PRD-00548,Thermostat 62,Maison,Thermostat,FOU-003,123.04,171.77,0.2,1
+PRD-00549,Thermostat 63,Maison,Thermostat,FOU-004,183.62,252.37,0.52,1
+PRD-00550,Thermostat 64,Maison,Thermostat,FOU-001,318.55,377.94,4.16,1
+PRD-00551,Thermostat 65,Maison,Thermostat,FOU-006,56.63,79.12,3.45,1
+PRD-00552,Thermostat 66,Maison,Thermostat,FOU-002,38.2,50.65,0.16,1
+PRD-00553,Thermostat 67,Maison,Thermostat,FOU-003,361.49,463.8,0.51,1
+PRD-00554,Thermostat 68,Maison,Thermostat,FOU-008,324.51,385.11,0.3,1
+PRD-00555,Thermostat 69,Maison,Thermostat,FOU-008,176.1,240.79,0.2,1
+PRD-00556,Thermostat 70,Maison,Thermostat,FOU-003,73.26,88.97,1.41,1
+PRD-00557,Thermostat 71,Maison,Thermostat,FOU-004,63.71,85.0,3.25,1
+PRD-00558,Thermostat 72,Maison,Thermostat,FOU-002,353.7,457.58,1.43,1
+PRD-00559,Thermostat 73,Maison,Thermostat,FOU-004,83.79,118.6,3.17,1
+PRD-00560,Thermostat 74,Maison,Thermostat,FOU-006,318.96,461.48,2.42,1
+PRD-00561,Thermostat 75,Maison,Thermostat,FOU-006,140.89,185.93,1.97,1
+PRD-00562,Thermostat 76,Maison,Thermostat,FOU-005,130.96,159.21,0.34,1
+PRD-00563,Thermostat 77,Maison,Thermostat,FOU-004,214.13,295.51,4.87,1
+PRD-00564,Thermostat 78,Maison,Thermostat,FOU-001,264.46,325.27,3.83,1
+PRD-00565,Thermostat 79,Maison,Thermostat,FOU-007,232.4,335.77,1.81,1
+PRD-00566,Thermostat 80,Maison,Thermostat,FOU-006,338.86,407.59,4.04,1
+PRD-00567,Thermostat 81,Maison,Thermostat,FOU-006,366.02,424.02,4.74,1
+PRD-00568,Camera securite 1,Maison,Camera securite,FOU-008,227.43,274.39,2.73,1
+PRD-00569,Camera securite 2,Maison,Camera securite,FOU-004,20.0,23.34,0.15,1
+PRD-00570,Camera securite 3,Maison,Camera securite,FOU-003,136.03,181.5,1.74,1
+PRD-00571,Camera securite 4,Maison,Camera securite,FOU-001,321.96,454.11,0.16,1
+PRD-00572,Camera securite 5,Maison,Camera securite,FOU-006,367.3,507.72,4.8,1
+PRD-00573,Camera securite 6,Maison,Camera securite,FOU-002,377.06,478.37,1.72,1
+PRD-00574,Camera securite 7,Maison,Camera securite,FOU-007,390.46,534.82,3.97,1
+PRD-00575,Camera securite 8,Maison,Camera securite,FOU-006,261.43,314.31,1.16,1
+PRD-00576,Camera securite 9,Maison,Camera securite,FOU-005,74.26,92.23,0.68,1
+PRD-00577,Camera securite 10,Maison,Camera securite,FOU-007,379.77,544.82,4.26,1
+PRD-00578,Camera securite 11,Maison,Camera securite,FOU-006,229.16,276.05,4.61,1
+PRD-00579,Camera securite 12,Maison,Camera securite,FOU-008,92.25,121.74,0.75,1
+PRD-00580,Camera securite 13,Maison,Camera securite,FOU-003,99.01,143.04,3.2,1
+PRD-00581,Camera securite 14,Maison,Camera securite,FOU-006,329.56,445.24,2.26,1
+PRD-00582,Camera securite 15,Maison,Camera securite,FOU-005,103.57,121.21,3.95,1
+PRD-00583,Camera securite 16,Maison,Camera securite,FOU-007,24.02,30.78,4.85,1
+PRD-00584,Camera securite 17,Maison,Camera securite,FOU-007,199.77,252.43,0.55,1
+PRD-00585,Camera securite 18,Maison,Camera securite,FOU-004,346.3,465.87,0.86,1
+PRD-00586,Camera securite 19,Maison,Camera securite,FOU-006,339.08,419.94,1.34,1
+PRD-00587,Camera securite 20,Maison,Camera securite,FOU-003,140.01,198.31,3.67,1
+PRD-00588,Camera securite 21,Maison,Camera securite,FOU-008,359.76,423.77,3.54,1
+PRD-00589,Camera securite 22,Maison,Camera securite,FOU-007,263.19,350.62,0.83,1
+PRD-00590,Camera securite 23,Maison,Camera securite,FOU-005,86.19,104.03,3.32,1
+PRD-00591,Camera securite 24,Maison,Camera securite,FOU-008,42.89,54.38,0.81,1
+PRD-00592,Camera securite 25,Maison,Camera securite,FOU-008,173.9,215.35,1.04,0
+PRD-00593,Camera securite 26,Maison,Camera securite,FOU-002,72.48,89.7,2.39,1
+PRD-00594,Camera securite 27,Maison,Camera securite,FOU-005,315.03,406.79,0.5,1
+PRD-00595,Camera securite 28,Maison,Camera securite,FOU-006,78.03,110.46,0.97,0
+PRD-00596,Camera securite 29,Maison,Camera securite,FOU-005,178.7,219.63,2.84,1
+PRD-00597,Camera securite 30,Maison,Camera securite,FOU-006,280.11,330.25,4.05,1
+PRD-00598,Camera securite 31,Maison,Camera securite,FOU-001,303.8,370.11,4.21,1
+PRD-00599,Camera securite 32,Maison,Camera securite,FOU-008,170.36,223.28,2.88,1
+PRD-00600,Camera securite 33,Maison,Camera securite,FOU-001,123.05,156.08,2.54,1
+PRD-00601,Camera securite 34,Maison,Camera securite,FOU-003,321.18,434.64,0.65,1
+PRD-00602,Camera securite 35,Maison,Camera securite,FOU-004,73.29,105.93,4.05,1
+PRD-00603,Camera securite 36,Maison,Camera securite,FOU-007,172.23,249.13,1.05,1
+PRD-00604,Camera securite 37,Maison,Camera securite,FOU-006,63.41,84.24,4.56,1
+PRD-00605,Camera securite 38,Maison,Camera securite,FOU-007,31.47,39.85,2.78,1
+PRD-00606,Camera securite 39,Maison,Camera securite,FOU-001,210.28,299.68,3.94,1
+PRD-00607,Camera securite 40,Maison,Camera securite,FOU-007,211.41,269.73,0.79,1
+PRD-00608,Camera securite 41,Maison,Camera securite,FOU-002,235.16,338.5,4.63,1
+PRD-00609,Camera securite 42,Maison,Camera securite,FOU-006,44.89,55.48,4.4,1
+PRD-00610,Camera securite 43,Maison,Camera securite,FOU-008,263.64,348.43,0.24,1
+PRD-00611,Camera securite 44,Maison,Camera securite,FOU-007,61.82,82.38,0.24,1
+PRD-00612,Camera securite 45,Maison,Camera securite,FOU-008,135.94,166.02,4.61,1
+PRD-00613,Camera securite 46,Maison,Camera securite,FOU-005,12.99,18.12,1.59,1
+PRD-00614,Camera securite 47,Maison,Camera securite,FOU-004,344.0,466.28,0.72,1
+PRD-00615,Camera securite 48,Maison,Camera securite,FOU-005,180.03,251.64,3.66,1
+PRD-00616,Camera securite 49,Maison,Camera securite,FOU-007,40.27,51.65,3.72,1
+PRD-00617,Camera securite 50,Maison,Camera securite,FOU-003,347.54,485.27,0.37,1
+PRD-00618,Camera securite 51,Maison,Camera securite,FOU-001,164.34,227.47,0.91,1
+PRD-00619,Camera securite 52,Maison,Camera securite,FOU-001,84.29,98.39,2.31,1
+PRD-00620,Camera securite 53,Maison,Camera securite,FOU-008,283.33,349.12,2.55,1
+PRD-00621,Camera securite 54,Maison,Camera securite,FOU-006,53.93,62.51,2.47,1
+PRD-00622,Camera securite 55,Maison,Camera securite,FOU-006,384.41,496.8,1.75,1
+PRD-00623,Camera securite 56,Maison,Camera securite,FOU-002,107.17,149.96,1.46,1
+PRD-00624,Camera securite 57,Maison,Camera securite,FOU-004,69.35,91.66,4.29,1
+PRD-00625,Camera securite 58,Maison,Camera securite,FOU-007,272.69,335.61,2.59,1
+PRD-00626,Camera securite 59,Maison,Camera securite,FOU-008,387.02,524.28,4.56,1
+PRD-00627,Camera securite 60,Maison,Camera securite,FOU-005,242.45,279.43,3.06,1
+PRD-00628,Camera securite 61,Maison,Camera securite,FOU-005,286.53,390.49,2.15,1
+PRD-00629,Camera securite 62,Maison,Camera securite,FOU-008,142.74,174.94,1.55,1
+PRD-00630,Camera securite 63,Maison,Camera securite,FOU-001,251.32,333.09,2.58,1
+PRD-00631,Camera securite 64,Maison,Camera securite,FOU-005,338.1,426.77,1.53,1
+PRD-00632,Camera securite 65,Maison,Camera securite,FOU-006,30.22,43.71,4.31,1
+PRD-00633,Camera securite 66,Maison,Camera securite,FOU-005,285.88,405.3,0.98,1
+PRD-00634,Camera securite 67,Maison,Camera securite,FOU-007,99.92,116.61,3.32,1
+PRD-00635,Camera securite 68,Maison,Camera securite,FOU-005,289.91,390.4,1.33,1
+PRD-00636,Camera securite 69,Maison,Camera securite,FOU-004,158.37,183.8,1.75,1
+PRD-00637,Camera securite 70,Maison,Camera securite,FOU-008,276.1,370.39,4.54,1
+PRD-00638,Camera securite 71,Maison,Camera securite,FOU-003,205.39,288.29,1.5,1
+PRD-00639,Camera securite 72,Maison,Camera securite,FOU-003,297.66,407.07,4.74,1
+PRD-00640,Camera securite 73,Maison,Camera securite,FOU-004,263.5,320.59,3.73,1
+PRD-00641,Camera securite 74,Maison,Camera securite,FOU-005,316.3,395.18,2.95,1
+PRD-00642,Camera securite 75,Maison,Camera securite,FOU-002,51.52,60.08,2.39,1
+PRD-00643,Camera securite 76,Maison,Camera securite,FOU-005,52.33,70.87,2.09,1
+PRD-00644,Camera securite 77,Maison,Camera securite,FOU-006,64.56,93.46,2.08,1
+PRD-00645,Camera securite 78,Maison,Camera securite,FOU-006,363.12,467.43,4.32,1
+PRD-00646,Camera securite 79,Maison,Camera securite,FOU-003,36.92,46.14,1.6,1
+PRD-00647,Camera securite 80,Maison,Camera securite,FOU-003,183.56,222.62,2.9,1
+PRD-00648,Camera securite 81,Maison,Camera securite,FOU-003,315.16,436.16,3.09,1
+PRD-00649,Lampe connectee 1,Maison,Lampe connectee,FOU-007,164.34,236.58,0.07,1
+PRD-00650,Lampe connectee 2,Maison,Lampe connectee,FOU-006,293.61,421.34,3.8,1
+PRD-00651,Lampe connectee 3,Maison,Lampe connectee,FOU-004,12.08,13.91,1.17,1
+PRD-00652,Lampe connectee 4,Maison,Lampe connectee,FOU-005,128.28,151.47,0.88,1
+PRD-00653,Lampe connectee 5,Maison,Lampe connectee,FOU-006,122.79,151.92,2.2,1
+PRD-00654,Lampe connectee 6,Maison,Lampe connectee,FOU-008,57.85,83.82,1.83,1
+PRD-00655,Lampe connectee 7,Maison,Lampe connectee,FOU-007,379.49,540.95,0.14,1
+PRD-00656,Lampe connectee 8,Maison,Lampe connectee,FOU-001,394.03,478.1,2.97,1
+PRD-00657,Lampe connectee 9,Maison,Lampe connectee,FOU-001,149.8,201.51,1.91,1
+PRD-00658,Lampe connectee 10,Maison,Lampe connectee,FOU-001,309.64,413.97,3.33,1
+PRD-00659,Lampe connectee 11,Maison,Lampe connectee,FOU-007,12.8,17.37,2.25,1
+PRD-00660,Lampe connectee 12,Maison,Lampe connectee,FOU-004,104.83,142.63,3.49,1
+PRD-00661,Lampe connectee 13,Maison,Lampe connectee,FOU-005,123.94,167.13,3.13,1
+PRD-00662,Lampe connectee 14,Maison,Lampe connectee,FOU-002,170.44,241.95,1.45,1
+PRD-00663,Lampe connectee 15,Maison,Lampe connectee,FOU-005,201.61,268.69,4.17,1
+PRD-00664,Lampe connectee 16,Maison,Lampe connectee,FOU-003,146.38,186.33,0.25,1
+PRD-00665,Lampe connectee 17,Maison,Lampe connectee,FOU-006,87.04,124.46,1.21,0
+PRD-00666,Lampe connectee 18,Maison,Lampe connectee,FOU-008,40.16,47.51,0.79,1
+PRD-00667,Lampe connectee 19,Maison,Lampe connectee,FOU-002,207.12,283.15,4.53,1
+PRD-00668,Lampe connectee 20,Maison,Lampe connectee,FOU-005,185.42,267.6,2.35,1
+PRD-00669,Lampe connectee 21,Maison,Lampe connectee,FOU-005,74.01,85.99,1.83,1
+PRD-00670,Lampe connectee 22,Maison,Lampe connectee,FOU-001,173.27,205.29,0.1,1
+PRD-00671,Lampe connectee 23,Maison,Lampe connectee,FOU-008,260.64,325.43,4.78,1
+PRD-00672,Lampe connectee 24,Maison,Lampe connectee,FOU-006,294.56,371.67,0.96,1
+PRD-00673,Lampe connectee 25,Maison,Lampe connectee,FOU-007,385.11,474.28,3.47,1
+PRD-00674,Lampe connectee 26,Maison,Lampe connectee,FOU-003,171.59,242.94,0.61,1
+PRD-00675,Lampe connectee 27,Maison,Lampe connectee,FOU-003,28.17,40.36,0.56,1
+PRD-00676,Lampe connectee 28,Maison,Lampe connectee,FOU-008,195.66,258.4,0.95,1
+PRD-00677,Lampe connectee 29,Maison,Lampe connectee,FOU-003,146.65,169.92,2.44,1
+PRD-00678,Lampe connectee 30,Maison,Lampe connectee,FOU-002,355.6,455.95,1.34,1
+PRD-00679,Lampe connectee 31,Maison,Lampe connectee,FOU-004,283.3,383.41,4.89,1
+PRD-00680,Lampe connectee 32,Maison,Lampe connectee,FOU-002,138.63,181.18,2.19,1
+PRD-00681,Lampe connectee 33,Maison,Lampe connectee,FOU-007,195.36,263.56,0.79,1
+PRD-00682,Lampe connectee 34,Maison,Lampe connectee,FOU-001,357.36,476.67,3.23,1
+PRD-00683,Lampe connectee 35,Maison,Lampe connectee,FOU-003,340.29,478.3,0.42,1
+PRD-00684,Lampe connectee 36,Maison,Lampe connectee,FOU-001,100.15,144.32,2.56,1
+PRD-00685,Lampe connectee 37,Maison,Lampe connectee,FOU-002,154.56,215.63,2.32,1
+PRD-00686,Lampe connectee 38,Maison,Lampe connectee,FOU-008,182.0,256.07,1.61,1
+PRD-00687,Lampe connectee 39,Maison,Lampe connectee,FOU-007,299.37,345.87,2.09,1
+PRD-00688,Lampe connectee 40,Maison,Lampe connectee,FOU-005,5.07,5.97,4.46,1
+PRD-00689,Lampe connectee 41,Maison,Lampe connectee,FOU-006,263.57,339.18,1.85,1
+PRD-00690,Lampe connectee 42,Maison,Lampe connectee,FOU-008,93.05,119.69,3.6,1
+PRD-00691,Lampe connectee 43,Maison,Lampe connectee,FOU-004,183.75,216.68,0.06,1
+PRD-00692,Lampe connectee 44,Maison,Lampe connectee,FOU-006,255.3,354.86,3.53,0
+PRD-00693,Lampe connectee 45,Maison,Lampe connectee,FOU-007,69.84,83.26,0.58,1
+PRD-00694,Lampe connectee 46,Maison,Lampe connectee,FOU-007,79.08,113.01,1.12,1
+PRD-00695,Lampe connectee 47,Maison,Lampe connectee,FOU-007,80.28,100.46,0.28,1
+PRD-00696,Lampe connectee 48,Maison,Lampe connectee,FOU-008,270.5,321.07,2.31,1
+PRD-00697,Lampe connectee 49,Maison,Lampe connectee,FOU-001,204.16,293.82,2.68,0
+PRD-00698,Lampe connectee 50,Maison,Lampe connectee,FOU-008,374.45,524.85,4.63,1
+PRD-00699,Lampe connectee 51,Maison,Lampe connectee,FOU-003,364.52,494.85,3.67,1
+PRD-00700,Lampe connectee 52,Maison,Lampe connectee,FOU-006,158.03,210.21,2.55,1
+PRD-00701,Lampe connectee 53,Maison,Lampe connectee,FOU-004,391.9,558.37,1.4,1
+PRD-00702,Lampe connectee 54,Maison,Lampe connectee,FOU-003,388.34,499.35,0.73,1
+PRD-00703,Lampe connectee 55,Maison,Lampe connectee,FOU-006,355.14,462.99,3.57,1
+PRD-00704,Lampe connectee 56,Maison,Lampe connectee,FOU-005,254.87,308.46,3.45,1
+PRD-00705,Lampe connectee 57,Maison,Lampe connectee,FOU-003,57.41,78.26,2.54,1
+PRD-00706,Lampe connectee 58,Maison,Lampe connectee,FOU-006,132.34,156.77,2.83,1
+PRD-00707,Lampe connectee 59,Maison,Lampe connectee,FOU-005,377.36,514.36,4.39,1
+PRD-00708,Lampe connectee 60,Maison,Lampe connectee,FOU-007,10.04,11.87,0.77,1
+PRD-00709,Lampe connectee 61,Maison,Lampe connectee,FOU-003,83.96,115.45,4.92,1
+PRD-00710,Lampe connectee 62,Maison,Lampe connectee,FOU-005,62.84,73.44,1.06,1
+PRD-00711,Lampe connectee 63,Maison,Lampe connectee,FOU-004,146.68,188.6,3.72,1
+PRD-00712,Lampe connectee 64,Maison,Lampe connectee,FOU-005,98.85,136.94,3.48,0
+PRD-00713,Lampe connectee 65,Maison,Lampe connectee,FOU-006,155.73,198.55,4.83,1
+PRD-00714,Lampe connectee 66,Maison,Lampe connectee,FOU-008,298.75,361.76,4.16,1
+PRD-00715,Lampe connectee 67,Maison,Lampe connectee,FOU-004,283.33,380.88,3.89,1
+PRD-00716,Lampe connectee 68,Maison,Lampe connectee,FOU-002,121.2,145.83,0.98,1
+PRD-00717,Lampe connectee 69,Maison,Lampe connectee,FOU-007,207.97,262.7,1.43,1
+PRD-00718,Lampe connectee 70,Maison,Lampe connectee,FOU-001,68.57,96.26,1.69,1
+PRD-00719,Lampe connectee 71,Maison,Lampe connectee,FOU-006,66.15,79.12,3.0,1
+PRD-00720,Lampe connectee 72,Maison,Lampe connectee,FOU-005,252.02,353.57,2.48,1
+PRD-00721,Lampe connectee 73,Maison,Lampe connectee,FOU-006,146.44,202.85,2.65,1
+PRD-00722,Lampe connectee 74,Maison,Lampe connectee,FOU-003,210.64,291.92,2.11,1
+PRD-00723,Lampe connectee 75,Maison,Lampe connectee,FOU-004,41.32,50.26,3.33,1
+PRD-00724,Lampe connectee 76,Maison,Lampe connectee,FOU-008,120.96,173.59,4.98,1
+PRD-00725,Lampe connectee 77,Maison,Lampe connectee,FOU-006,392.55,452.47,2.26,1
+PRD-00726,Lampe connectee 78,Maison,Lampe connectee,FOU-001,247.41,330.62,3.43,1
+PRD-00727,Lampe connectee 79,Maison,Lampe connectee,FOU-007,366.79,525.79,1.32,1
+PRD-00728,Lampe connectee 80,Maison,Lampe connectee,FOU-006,14.76,19.26,2.6,1
+PRD-00729,Lampe connectee 81,Maison,Lampe connectee,FOU-004,197.29,244.43,1.64,1
+PRD-00730,Prise WiFi 1,Maison,Prise WiFi,FOU-001,42.9,61.84,3.15,1
+PRD-00731,Prise WiFi 2,Maison,Prise WiFi,FOU-007,253.66,307.93,4.19,1
+PRD-00732,Prise WiFi 3,Maison,Prise WiFi,FOU-007,332.36,469.82,3.25,1
+PRD-00733,Prise WiFi 4,Maison,Prise WiFi,FOU-008,300.02,358.86,3.6,0
+PRD-00734,Prise WiFi 5,Maison,Prise WiFi,FOU-005,33.93,40.83,2.81,1
+PRD-00735,Prise WiFi 6,Maison,Prise WiFi,FOU-007,94.92,116.52,2.28,1
+PRD-00736,Prise WiFi 7,Maison,Prise WiFi,FOU-002,129.98,164.67,2.7,1
+PRD-00737,Prise WiFi 8,Maison,Prise WiFi,FOU-001,249.25,343.16,3.52,1
+PRD-00738,Prise WiFi 9,Maison,Prise WiFi,FOU-005,371.58,439.15,3.05,1
+PRD-00739,Prise WiFi 10,Maison,Prise WiFi,FOU-001,371.04,469.15,2.4,1
+PRD-00740,Prise WiFi 11,Maison,Prise WiFi,FOU-005,58.87,74.61,4.8,1
+PRD-00741,Prise WiFi 12,Maison,Prise WiFi,FOU-006,272.53,388.15,4.79,0
+PRD-00742,Prise WiFi 13,Maison,Prise WiFi,FOU-001,350.53,417.98,0.07,1
+PRD-00743,Prise WiFi 14,Maison,Prise WiFi,FOU-005,217.18,311.46,1.09,1
+PRD-00744,Prise WiFi 15,Maison,Prise WiFi,FOU-003,291.75,354.04,0.85,1
+PRD-00745,Prise WiFi 16,Maison,Prise WiFi,FOU-003,334.73,404.45,3.37,1
+PRD-00746,Prise WiFi 17,Maison,Prise WiFi,FOU-008,26.48,36.42,3.24,1
+PRD-00747,Prise WiFi 18,Maison,Prise WiFi,FOU-004,270.32,331.2,3.64,1
+PRD-00748,Prise WiFi 19,Maison,Prise WiFi,FOU-004,135.69,161.26,0.55,1
+PRD-00749,Prise WiFi 20,Maison,Prise WiFi,FOU-008,360.55,449.01,1.68,1
+PRD-00750,Prise WiFi 21,Maison,Prise WiFi,FOU-006,278.92,333.51,4.05,1
+PRD-00751,Prise WiFi 22,Maison,Prise WiFi,FOU-004,71.61,89.08,3.58,1
+PRD-00752,Prise WiFi 23,Maison,Prise WiFi,FOU-006,114.29,143.76,4.4,1
+PRD-00753,Prise WiFi 24,Maison,Prise WiFi,FOU-002,146.7,182.15,0.92,1
+PRD-00754,Prise WiFi 25,Maison,Prise WiFi,FOU-003,337.51,475.08,4.46,1
+PRD-00755,Prise WiFi 26,Maison,Prise WiFi,FOU-002,294.75,394.37,4.47,1
+PRD-00756,Prise WiFi 27,Maison,Prise WiFi,FOU-007,254.49,354.71,3.86,1
+PRD-00757,Prise WiFi 28,Maison,Prise WiFi,FOU-008,19.48,23.93,3.29,1
+PRD-00758,Prise WiFi 29,Maison,Prise WiFi,FOU-005,160.04,226.85,0.71,1
+PRD-00759,Prise WiFi 30,Maison,Prise WiFi,FOU-001,40.77,51.34,3.33,1
+PRD-00760,Prise WiFi 31,Maison,Prise WiFi,FOU-003,323.58,431.72,3.8,1
+PRD-00761,Prise WiFi 32,Maison,Prise WiFi,FOU-003,67.89,89.61,3.69,1
+PRD-00762,Prise WiFi 33,Maison,Prise WiFi,FOU-008,146.72,178.36,1.2,1
+PRD-00763,Prise WiFi 34,Maison,Prise WiFi,FOU-006,97.44,131.6,1.97,1
+PRD-00764,Prise WiFi 35,Maison,Prise WiFi,FOU-006,353.21,410.42,0.56,1
+PRD-00765,Prise WiFi 36,Maison,Prise WiFi,FOU-005,255.26,314.49,2.91,1
+PRD-00766,Prise WiFi 37,Maison,Prise WiFi,FOU-002,153.78,194.31,2.61,1
+PRD-00767,Prise WiFi 38,Maison,Prise WiFi,FOU-006,363.36,474.15,4.1,1
+PRD-00768,Prise WiFi 39,Maison,Prise WiFi,FOU-001,318.1,450.48,2.53,1
+PRD-00769,Prise WiFi 40,Maison,Prise WiFi,FOU-005,70.41,82.6,1.1,1
+PRD-00770,Prise WiFi 41,Maison,Prise WiFi,FOU-002,148.08,202.16,3.32,1
+PRD-00771,Prise WiFi 42,Maison,Prise WiFi,FOU-008,135.44,160.36,2.42,1
+PRD-00772,Prise WiFi 43,Maison,Prise WiFi,FOU-004,260.67,331.9,0.26,1
+PRD-00773,Prise WiFi 44,Maison,Prise WiFi,FOU-001,68.65,91.91,4.46,1
+PRD-00774,Prise WiFi 45,Maison,Prise WiFi,FOU-007,70.7,100.87,3.02,1
+PRD-00775,Prise WiFi 46,Maison,Prise WiFi,FOU-005,12.35,16.87,4.74,1
+PRD-00776,Prise WiFi 47,Maison,Prise WiFi,FOU-008,244.58,315.86,0.89,1
+PRD-00777,Prise WiFi 48,Maison,Prise WiFi,FOU-003,242.33,336.45,3.13,1
+PRD-00778,Prise WiFi 49,Maison,Prise WiFi,FOU-008,71.25,96.59,3.0,1
+PRD-00779,Prise WiFi 50,Maison,Prise WiFi,FOU-001,154.39,183.67,1.05,1
+PRD-00780,Prise WiFi 51,Maison,Prise WiFi,FOU-003,204.22,260.57,3.05,1
+PRD-00781,Prise WiFi 52,Maison,Prise WiFi,FOU-002,361.14,480.3,0.51,1
+PRD-00782,Prise WiFi 53,Maison,Prise WiFi,FOU-001,361.28,473.92,4.49,1
+PRD-00783,Prise WiFi 54,Maison,Prise WiFi,FOU-006,261.45,341.61,4.38,1
+PRD-00784,Prise WiFi 55,Maison,Prise WiFi,FOU-008,174.44,249.72,3.96,1
+PRD-00785,Prise WiFi 56,Maison,Prise WiFi,FOU-002,237.67,326.18,2.16,1
+PRD-00786,Prise WiFi 57,Maison,Prise WiFi,FOU-002,307.51,437.59,1.45,1
+PRD-00787,Prise WiFi 58,Maison,Prise WiFi,FOU-001,166.42,200.82,2.91,1
+PRD-00788,Prise WiFi 59,Maison,Prise WiFi,FOU-006,7.84,10.56,2.07,1
+PRD-00789,Prise WiFi 60,Maison,Prise WiFi,FOU-005,173.3,229.73,4.28,1
+PRD-00790,Prise WiFi 61,Maison,Prise WiFi,FOU-007,149.43,184.2,3.79,1
+PRD-00791,Prise WiFi 62,Maison,Prise WiFi,FOU-006,314.6,407.33,2.82,1
+PRD-00792,Prise WiFi 63,Maison,Prise WiFi,FOU-007,395.46,523.31,3.69,1
+PRD-00793,Prise WiFi 64,Maison,Prise WiFi,FOU-008,265.42,364.78,3.93,1
+PRD-00794,Prise WiFi 65,Maison,Prise WiFi,FOU-006,44.61,58.1,4.01,1
+PRD-00795,Prise WiFi 66,Maison,Prise WiFi,FOU-007,275.4,321.01,4.82,0
+PRD-00796,Prise WiFi 67,Maison,Prise WiFi,FOU-007,40.98,48.91,0.49,1
+PRD-00797,Prise WiFi 68,Maison,Prise WiFi,FOU-007,151.48,201.88,4.66,1
+PRD-00798,Prise WiFi 69,Maison,Prise WiFi,FOU-001,264.19,326.52,4.73,1
+PRD-00799,Prise WiFi 70,Maison,Prise WiFi,FOU-004,257.92,330.57,4.26,1
+PRD-00800,Prise WiFi 71,Maison,Prise WiFi,FOU-004,209.67,253.37,3.1,1
+PRD-00801,Prise WiFi 72,Maison,Prise WiFi,FOU-003,147.1,198.07,0.48,1
+PRD-00802,Prise WiFi 73,Maison,Prise WiFi,FOU-007,162.78,219.9,2.95,1
+PRD-00803,Prise WiFi 74,Maison,Prise WiFi,FOU-002,296.09,346.6,2.77,1
+PRD-00804,Prise WiFi 75,Maison,Prise WiFi,FOU-006,225.85,299.22,4.82,1
+PRD-00805,Prise WiFi 76,Maison,Prise WiFi,FOU-007,244.51,295.46,2.9,1
+PRD-00806,Prise WiFi 77,Maison,Prise WiFi,FOU-002,165.82,195.99,2.54,1
+PRD-00807,Prise WiFi 78,Maison,Prise WiFi,FOU-005,51.22,66.79,4.39,1
+PRD-00808,Prise WiFi 79,Maison,Prise WiFi,FOU-007,232.08,315.22,2.84,1
+PRD-00809,Prise WiFi 80,Maison,Prise WiFi,FOU-008,304.2,437.55,3.42,1
+PRD-00810,Prise WiFi 81,Maison,Prise WiFi,FOU-005,345.5,447.28,0.38,1
+PRD-00811,Coque telephone 1,Accessoires,Coque telephone,FOU-004,397.71,538.13,4.01,1
+PRD-00812,Coque telephone 2,Accessoires,Coque telephone,FOU-005,144.47,189.36,1.28,1
+PRD-00813,Coque telephone 3,Accessoires,Coque telephone,FOU-002,271.11,378.56,2.8,1
+PRD-00814,Coque telephone 4,Accessoires,Coque telephone,FOU-005,128.98,156.78,0.95,1
+PRD-00815,Coque telephone 5,Accessoires,Coque telephone,FOU-004,372.45,449.57,1.21,1
+PRD-00816,Coque telephone 6,Accessoires,Coque telephone,FOU-004,109.84,133.87,4.19,1
+PRD-00817,Coque telephone 7,Accessoires,Coque telephone,FOU-002,312.68,370.83,3.4,1
+PRD-00818,Coque telephone 8,Accessoires,Coque telephone,FOU-001,247.46,341.31,4.25,1
+PRD-00819,Coque telephone 9,Accessoires,Coque telephone,FOU-005,129.59,183.94,2.48,1
+PRD-00820,Coque telephone 10,Accessoires,Coque telephone,FOU-004,366.82,452.69,3.76,1
+PRD-00821,Coque telephone 11,Accessoires,Coque telephone,FOU-001,212.67,271.57,2.54,1
+PRD-00822,Coque telephone 12,Accessoires,Coque telephone,FOU-002,276.1,331.99,3.51,1
+PRD-00823,Coque telephone 13,Accessoires,Coque telephone,FOU-004,277.24,319.81,1.93,1
+PRD-00824,Coque telephone 14,Accessoires,Coque telephone,FOU-003,147.83,208.23,2.77,1
+PRD-00825,Coque telephone 15,Accessoires,Coque telephone,FOU-006,191.18,255.02,0.96,1
+PRD-00826,Coque telephone 16,Accessoires,Coque telephone,FOU-006,170.54,234.6,4.28,1
+PRD-00827,Coque telephone 17,Accessoires,Coque telephone,FOU-004,76.06,90.46,4.08,1
+PRD-00828,Coque telephone 18,Accessoires,Coque telephone,FOU-007,322.61,424.75,1.02,1
+PRD-00829,Coque telephone 19,Accessoires,Coque telephone,FOU-001,296.72,383.33,0.92,1
+PRD-00830,Coque telephone 20,Accessoires,Coque telephone,FOU-006,398.25,559.47,3.94,1
+PRD-00831,Coque telephone 21,Accessoires,Coque telephone,FOU-007,227.04,299.77,0.54,1
+PRD-00832,Coque telephone 22,Accessoires,Coque telephone,FOU-002,90.11,110.5,2.28,1
+PRD-00833,Coque telephone 23,Accessoires,Coque telephone,FOU-005,147.58,194.53,1.75,1
+PRD-00834,Coque telephone 24,Accessoires,Coque telephone,FOU-004,143.68,194.52,2.91,1
+PRD-00835,Coque telephone 25,Accessoires,Coque telephone,FOU-005,217.68,314.29,1.81,1
+PRD-00836,Coque telephone 26,Accessoires,Coque telephone,FOU-002,197.56,270.85,1.94,1
+PRD-00837,Coque telephone 27,Accessoires,Coque telephone,FOU-003,254.53,303.77,3.22,1
+PRD-00838,Coque telephone 28,Accessoires,Coque telephone,FOU-007,171.62,228.89,4.25,1
+PRD-00839,Coque telephone 29,Accessoires,Coque telephone,FOU-006,68.99,84.06,3.28,1
+PRD-00840,Coque telephone 30,Accessoires,Coque telephone,FOU-008,244.13,309.71,3.92,1
+PRD-00841,Coque telephone 31,Accessoires,Coque telephone,FOU-008,300.42,392.43,2.1,1
+PRD-00842,Coque telephone 32,Accessoires,Coque telephone,FOU-005,14.12,19.32,4.71,1
+PRD-00843,Coque telephone 33,Accessoires,Coque telephone,FOU-002,36.63,43.96,0.52,1
+PRD-00844,Coque telephone 34,Accessoires,Coque telephone,FOU-007,191.91,223.8,2.64,1
+PRD-00845,Coque telephone 35,Accessoires,Coque telephone,FOU-002,46.05,61.5,3.29,1
+PRD-00846,Coque telephone 36,Accessoires,Coque telephone,FOU-005,127.2,155.72,2.24,1
+PRD-00847,Coque telephone 37,Accessoires,Coque telephone,FOU-001,213.06,255.92,3.33,1
+PRD-00848,Coque telephone 38,Accessoires,Coque telephone,FOU-005,133.45,172.53,2.77,1
+PRD-00849,Coque telephone 39,Accessoires,Coque telephone,FOU-008,379.65,498.02,3.17,1
+PRD-00850,Coque telephone 40,Accessoires,Coque telephone,FOU-005,227.77,297.7,4.55,1
+PRD-00851,Coque telephone 41,Accessoires,Coque telephone,FOU-005,94.72,111.47,1.86,1
+PRD-00852,Coque telephone 42,Accessoires,Coque telephone,FOU-003,124.91,143.65,1.75,1
+PRD-00853,Coque telephone 43,Accessoires,Coque telephone,FOU-008,8.29,11.83,1.53,1
+PRD-00854,Coque telephone 44,Accessoires,Coque telephone,FOU-001,320.2,425.58,2.76,1
+PRD-00855,Coque telephone 45,Accessoires,Coque telephone,FOU-004,353.45,452.82,0.86,1
+PRD-00856,Coque telephone 46,Accessoires,Coque telephone,FOU-005,158.94,200.82,0.44,1
+PRD-00857,Coque telephone 47,Accessoires,Coque telephone,FOU-005,209.06,290.59,1.46,1
+PRD-00858,Coque telephone 48,Accessoires,Coque telephone,FOU-002,324.48,413.35,0.95,1
+PRD-00859,Coque telephone 49,Accessoires,Coque telephone,FOU-005,256.57,342.6,3.52,1
+PRD-00860,Coque telephone 50,Accessoires,Coque telephone,FOU-001,131.65,157.41,0.97,1
+PRD-00861,Coque telephone 51,Accessoires,Coque telephone,FOU-001,111.33,151.92,1.2,1
+PRD-00862,Coque telephone 52,Accessoires,Coque telephone,FOU-005,199.96,250.46,3.94,1
+PRD-00863,Coque telephone 53,Accessoires,Coque telephone,FOU-001,151.7,206.17,1.68,1
+PRD-00864,Coque telephone 54,Accessoires,Coque telephone,FOU-007,380.9,444.44,0.4,1
+PRD-00865,Coque telephone 55,Accessoires,Coque telephone,FOU-007,80.92,113.49,4.15,1
+PRD-00866,Coque telephone 56,Accessoires,Coque telephone,FOU-008,308.42,377.72,1.27,1
+PRD-00867,Coque telephone 57,Accessoires,Coque telephone,FOU-002,83.68,114.69,2.63,1
+PRD-00868,Coque telephone 58,Accessoires,Coque telephone,FOU-005,191.77,259.74,4.68,1
+PRD-00869,Coque telephone 59,Accessoires,Coque telephone,FOU-002,292.65,401.93,1.3,1
+PRD-00870,Coque telephone 60,Accessoires,Coque telephone,FOU-004,83.5,118.26,4.87,1
+PRD-00871,Coque telephone 61,Accessoires,Coque telephone,FOU-005,176.49,203.76,2.94,1
+PRD-00872,Coque telephone 62,Accessoires,Coque telephone,FOU-008,101.02,145.53,3.46,1
+PRD-00873,Coque telephone 63,Accessoires,Coque telephone,FOU-008,309.46,378.97,0.5,1
+PRD-00874,Coque telephone 64,Accessoires,Coque telephone,FOU-001,372.69,540.06,0.35,1
+PRD-00875,Coque telephone 65,Accessoires,Coque telephone,FOU-003,282.02,391.29,2.46,1
+PRD-00876,Coque telephone 66,Accessoires,Coque telephone,FOU-006,225.55,303.0,4.04,1
+PRD-00877,Coque telephone 67,Accessoires,Coque telephone,FOU-006,81.22,110.2,3.64,1
+PRD-00878,Coque telephone 68,Accessoires,Coque telephone,FOU-005,20.6,28.06,2.74,1
+PRD-00879,Coque telephone 69,Accessoires,Coque telephone,FOU-006,228.85,300.5,3.68,1
+PRD-00880,Coque telephone 70,Accessoires,Coque telephone,FOU-003,333.38,474.85,0.39,1
+PRD-00881,Coque telephone 71,Accessoires,Coque telephone,FOU-006,121.79,149.68,2.3,1
+PRD-00882,Coque telephone 72,Accessoires,Coque telephone,FOU-001,204.85,280.66,3.12,1
+PRD-00883,Coque telephone 73,Accessoires,Coque telephone,FOU-002,249.98,311.53,3.31,1
+PRD-00884,Coque telephone 74,Accessoires,Coque telephone,FOU-008,158.06,206.62,3.84,1
+PRD-00885,Coque telephone 75,Accessoires,Coque telephone,FOU-006,116.84,148.73,0.6,1
+PRD-00886,Coque telephone 76,Accessoires,Coque telephone,FOU-003,31.34,43.89,0.93,0
+PRD-00887,Coque telephone 77,Accessoires,Coque telephone,FOU-001,47.29,57.1,2.88,1
+PRD-00888,Coque telephone 78,Accessoires,Coque telephone,FOU-005,264.88,346.4,0.29,1
+PRD-00889,Coque telephone 79,Accessoires,Coque telephone,FOU-004,288.55,332.97,3.3,1
+PRD-00890,Coque telephone 80,Accessoires,Coque telephone,FOU-001,333.67,430.57,1.84,1
+PRD-00891,Coque telephone 81,Accessoires,Coque telephone,FOU-001,356.72,498.2,4.13,1
+PRD-00892,Chargeur 1,Accessoires,Chargeur,FOU-005,21.06,24.66,0.44,1
+PRD-00893,Chargeur 2,Accessoires,Chargeur,FOU-004,210.2,248.11,2.68,1
+PRD-00894,Chargeur 3,Accessoires,Chargeur,FOU-003,212.85,260.66,2.81,1
+PRD-00895,Chargeur 4,Accessoires,Chargeur,FOU-006,299.71,413.57,3.39,1
+PRD-00896,Chargeur 5,Accessoires,Chargeur,FOU-003,173.69,205.17,2.77,1
+PRD-00897,Chargeur 6,Accessoires,Chargeur,FOU-008,264.73,346.84,4.67,1
+PRD-00898,Chargeur 7,Accessoires,Chargeur,FOU-006,222.28,322.1,2.09,1
+PRD-00899,Chargeur 8,Accessoires,Chargeur,FOU-004,331.33,413.18,2.84,1
+PRD-00900,Chargeur 9,Accessoires,Chargeur,FOU-005,307.45,438.99,1.83,1
+PRD-00901,Chargeur 10,Accessoires,Chargeur,FOU-001,384.13,441.77,4.92,1
+PRD-00902,Chargeur 11,Accessoires,Chargeur,FOU-005,209.46,303.3,0.08,1
+PRD-00903,Chargeur 12,Accessoires,Chargeur,FOU-005,89.86,111.83,4.6,1
+PRD-00904,Chargeur 13,Accessoires,Chargeur,FOU-002,230.41,304.48,0.24,1
+PRD-00905,Chargeur 14,Accessoires,Chargeur,FOU-004,59.67,75.19,1.2,1
+PRD-00906,Chargeur 15,Accessoires,Chargeur,FOU-004,41.3,52.45,3.68,1
+PRD-00907,Chargeur 16,Accessoires,Chargeur,FOU-002,318.2,382.44,3.0,1
+PRD-00908,Chargeur 17,Accessoires,Chargeur,FOU-002,293.66,388.48,3.91,1
+PRD-00909,Chargeur 18,Accessoires,Chargeur,FOU-007,137.08,193.82,2.11,1
+PRD-00910,Chargeur 19,Accessoires,Chargeur,FOU-001,348.57,424.56,3.19,1
+PRD-00911,Chargeur 20,Accessoires,Chargeur,FOU-006,26.38,34.49,2.72,1
+PRD-00912,Chargeur 21,Accessoires,Chargeur,FOU-001,203.45,247.44,3.38,1
+PRD-00913,Chargeur 22,Accessoires,Chargeur,FOU-002,388.56,534.6,1.15,1
+PRD-00914,Chargeur 23,Accessoires,Chargeur,FOU-002,160.76,191.25,2.41,1
+PRD-00915,Chargeur 24,Accessoires,Chargeur,FOU-007,221.52,272.2,2.53,1
+PRD-00916,Chargeur 25,Accessoires,Chargeur,FOU-004,56.5,67.26,2.46,1
+PRD-00917,Chargeur 26,Accessoires,Chargeur,FOU-004,82.46,110.07,1.25,1
+PRD-00918,Chargeur 27,Accessoires,Chargeur,FOU-002,174.88,237.04,0.61,1
+PRD-00919,Chargeur 28,Accessoires,Chargeur,FOU-006,149.28,180.2,2.99,0
+PRD-00920,Chargeur 29,Accessoires,Chargeur,FOU-008,125.4,181.37,3.13,1
+PRD-00921,Chargeur 30,Accessoires,Chargeur,FOU-006,370.06,451.49,0.82,1
+PRD-00922,Chargeur 31,Accessoires,Chargeur,FOU-004,38.9,53.37,4.75,1
+PRD-00923,Chargeur 32,Accessoires,Chargeur,FOU-001,348.16,486.05,1.75,1
+PRD-00924,Chargeur 33,Accessoires,Chargeur,FOU-006,125.52,162.09,1.08,1
+PRD-00925,Chargeur 34,Accessoires,Chargeur,FOU-005,85.5,111.75,2.77,1
+PRD-00926,Chargeur 35,Accessoires,Chargeur,FOU-001,396.96,539.28,1.91,1
+PRD-00927,Chargeur 36,Accessoires,Chargeur,FOU-001,213.09,261.38,1.46,1
+PRD-00928,Chargeur 37,Accessoires,Chargeur,FOU-001,249.1,290.43,0.38,1
+PRD-00929,Chargeur 38,Accessoires,Chargeur,FOU-006,266.88,380.0,4.33,0
+PRD-00930,Chargeur 39,Accessoires,Chargeur,FOU-004,347.63,467.5,4.9,1
+PRD-00931,Chargeur 40,Accessoires,Chargeur,FOU-008,285.33,405.5,4.34,1
+PRD-00932,Chargeur 41,Accessoires,Chargeur,FOU-008,78.63,102.23,2.83,1
+PRD-00933,Chargeur 42,Accessoires,Chargeur,FOU-005,20.7,29.53,1.7,1
+PRD-00934,Chargeur 43,Accessoires,Chargeur,FOU-006,67.02,84.05,1.81,1
+PRD-00935,Chargeur 44,Accessoires,Chargeur,FOU-005,398.42,575.15,4.07,1
+PRD-00936,Chargeur 45,Accessoires,Chargeur,FOU-001,352.08,498.94,4.72,1
+PRD-00937,Chargeur 46,Accessoires,Chargeur,FOU-007,94.11,117.88,3.3,1
+PRD-00938,Chargeur 47,Accessoires,Chargeur,FOU-004,155.97,224.31,2.12,1
+PRD-00939,Chargeur 48,Accessoires,Chargeur,FOU-006,173.45,215.72,2.27,1
+PRD-00940,Chargeur 49,Accessoires,Chargeur,FOU-004,262.73,347.94,4.32,1
+PRD-00941,Chargeur 50,Accessoires,Chargeur,FOU-003,283.53,370.61,2.18,1
+PRD-00942,Chargeur 51,Accessoires,Chargeur,FOU-003,309.17,416.41,1.62,1
+PRD-00943,Chargeur 52,Accessoires,Chargeur,FOU-006,379.7,450.14,4.21,1
+PRD-00944,Chargeur 53,Accessoires,Chargeur,FOU-007,16.65,20.74,4.81,1
+PRD-00945,Chargeur 54,Accessoires,Chargeur,FOU-005,299.52,418.28,0.8,1
+PRD-00946,Chargeur 55,Accessoires,Chargeur,FOU-005,56.96,65.95,3.05,1
+PRD-00947,Chargeur 56,Accessoires,Chargeur,FOU-001,240.56,293.31,1.83,1
+PRD-00948,Chargeur 57,Accessoires,Chargeur,FOU-008,193.26,251.37,3.57,1
+PRD-00949,Chargeur 58,Accessoires,Chargeur,FOU-003,341.59,443.19,0.86,1
+PRD-00950,Chargeur 59,Accessoires,Chargeur,FOU-005,166.39,239.71,4.75,1
+PRD-00951,Chargeur 60,Accessoires,Chargeur,FOU-004,270.18,327.15,0.38,1
+PRD-00952,Chargeur 61,Accessoires,Chargeur,FOU-008,394.32,556.05,3.45,1
+PRD-00953,Chargeur 62,Accessoires,Chargeur,FOU-001,355.6,454.55,3.06,1
+PRD-00954,Chargeur 63,Accessoires,Chargeur,FOU-001,289.48,367.13,2.63,1
+PRD-00955,Chargeur 64,Accessoires,Chargeur,FOU-004,331.67,385.64,2.62,1
+PRD-00956,Chargeur 65,Accessoires,Chargeur,FOU-001,295.39,389.12,0.99,1
+PRD-00957,Chargeur 66,Accessoires,Chargeur,FOU-005,354.34,489.73,2.33,1
+PRD-00958,Chargeur 67,Accessoires,Chargeur,FOU-003,247.19,288.31,2.34,1
+PRD-00959,Chargeur 68,Accessoires,Chargeur,FOU-003,40.72,52.94,3.9,1
+PRD-00960,Chargeur 69,Accessoires,Chargeur,FOU-007,279.97,333.33,1.65,0
+PRD-00961,Chargeur 70,Accessoires,Chargeur,FOU-004,184.2,261.38,4.42,1
+PRD-00962,Chargeur 71,Accessoires,Chargeur,FOU-003,133.01,178.84,3.61,1
+PRD-00963,Chargeur 72,Accessoires,Chargeur,FOU-006,50.1,64.37,0.47,1
+PRD-00964,Chargeur 73,Accessoires,Chargeur,FOU-003,292.12,421.4,1.92,1
+PRD-00965,Chargeur 74,Accessoires,Chargeur,FOU-003,308.46,439.15,0.85,1
+PRD-00966,Chargeur 75,Accessoires,Chargeur,FOU-005,308.82,359.9,1.58,1
+PRD-00967,Chargeur 76,Accessoires,Chargeur,FOU-002,181.27,242.53,4.5,1
+PRD-00968,Chargeur 77,Accessoires,Chargeur,FOU-001,6.4,8.83,2.32,1
+PRD-00969,Chargeur 78,Accessoires,Chargeur,FOU-008,219.68,253.01,1.23,1
+PRD-00970,Chargeur 79,Accessoires,Chargeur,FOU-002,192.91,245.58,3.03,0
+PRD-00971,Chargeur 80,Accessoires,Chargeur,FOU-004,353.46,435.97,0.29,1
+PRD-00972,Chargeur 81,Accessoires,Chargeur,FOU-001,263.04,305.39,3.35,1
+PRD-00973,Sac a dos 1,Accessoires,Sac a dos,FOU-001,122.88,175.24,0.59,1
+PRD-00974,Sac a dos 2,Accessoires,Sac a dos,FOU-003,68.73,84.9,4.83,1
+PRD-00975,Sac a dos 3,Accessoires,Sac a dos,FOU-005,147.27,170.94,1.65,1
+PRD-00976,Sac a dos 4,Accessoires,Sac a dos,FOU-002,329.0,453.21,1.5,1
+PRD-00977,Sac a dos 5,Accessoires,Sac a dos,FOU-007,279.37,344.27,2.65,1
+PRD-00978,Sac a dos 6,Accessoires,Sac a dos,FOU-002,246.76,291.87,2.44,1
+PRD-00979,Sac a dos 7,Accessoires,Sac a dos,FOU-005,373.89,540.6,2.16,1
+PRD-00980,Sac a dos 8,Accessoires,Sac a dos,FOU-006,107.57,142.27,4.64,1
+PRD-00981,Sac a dos 9,Accessoires,Sac a dos,FOU-008,201.08,275.23,2.49,1
+PRD-00982,Sac a dos 10,Accessoires,Sac a dos,FOU-004,245.72,334.81,0.06,0
+PRD-00983,Sac a dos 11,Accessoires,Sac a dos,FOU-004,252.06,298.79,4.01,1
+PRD-00984,Sac a dos 12,Accessoires,Sac a dos,FOU-004,168.55,210.71,0.11,1
+PRD-00985,Sac a dos 13,Accessoires,Sac a dos,FOU-005,116.24,161.23,1.54,1
+PRD-00986,Sac a dos 14,Accessoires,Sac a dos,FOU-006,307.98,364.69,1.74,1
+PRD-00987,Sac a dos 15,Accessoires,Sac a dos,FOU-003,248.32,287.74,1.01,1
+PRD-00988,Sac a dos 16,Accessoires,Sac a dos,FOU-008,369.3,477.78,4.0,1
+PRD-00989,Sac a dos 17,Accessoires,Sac a dos,FOU-006,195.19,261.2,2.34,1
+PRD-00990,Sac a dos 18,Accessoires,Sac a dos,FOU-005,371.48,433.45,2.85,1
+PRD-00991,Sac a dos 19,Accessoires,Sac a dos,FOU-006,224.29,259.19,4.01,1
+PRD-00992,Sac a dos 20,Accessoires,Sac a dos,FOU-005,144.67,208.45,4.21,1
+PRD-00993,Sac a dos 21,Accessoires,Sac a dos,FOU-003,153.22,200.76,2.88,1
+PRD-00994,Sac a dos 22,Accessoires,Sac a dos,FOU-005,240.1,338.39,3.54,1
+PRD-00995,Sac a dos 23,Accessoires,Sac a dos,FOU-008,17.49,22.29,4.39,1
+PRD-00996,Sac a dos 24,Accessoires,Sac a dos,FOU-005,332.64,412.74,0.92,1
+PRD-00997,Sac a dos 25,Accessoires,Sac a dos,FOU-002,19.77,23.93,2.25,0
+PRD-00998,Sac a dos 26,Accessoires,Sac a dos,FOU-004,195.65,254.35,1.73,1
+PRD-00999,Sac a dos 27,Accessoires,Sac a dos,FOU-006,350.18,435.31,0.76,1
+PRD-01000,Sac a dos 28,Accessoires,Sac a dos,FOU-003,329.74,471.99,1.07,0
+PRD-01001,Sac a dos 29,Accessoires,Sac a dos,FOU-002,158.1,222.83,0.07,1
+PRD-01002,Sac a dos 30,Accessoires,Sac a dos,FOU-002,276.39,367.13,1.7,1
+PRD-01003,Sac a dos 31,Accessoires,Sac a dos,FOU-005,45.73,63.1,0.16,1
+PRD-01004,Sac a dos 32,Accessoires,Sac a dos,FOU-004,257.35,312.15,1.0,1
+PRD-01005,Sac a dos 33,Accessoires,Sac a dos,FOU-002,131.06,168.06,1.4,1
+PRD-01006,Sac a dos 34,Accessoires,Sac a dos,FOU-002,50.21,72.18,1.07,1
+PRD-01007,Sac a dos 35,Accessoires,Sac a dos,FOU-005,130.8,155.97,2.89,1
+PRD-01008,Sac a dos 36,Accessoires,Sac a dos,FOU-008,127.99,181.45,0.3,0
+PRD-01009,Sac a dos 37,Accessoires,Sac a dos,FOU-007,361.8,421.55,0.32,1
+PRD-01010,Sac a dos 38,Accessoires,Sac a dos,FOU-008,75.7,100.59,3.1,1
+PRD-01011,Sac a dos 39,Accessoires,Sac a dos,FOU-002,327.89,447.2,4.87,1
+PRD-01012,Sac a dos 40,Accessoires,Sac a dos,FOU-008,188.95,224.76,0.53,1
+PRD-01013,Sac a dos 41,Accessoires,Sac a dos,FOU-008,259.55,358.17,1.2,1
+PRD-01014,Sac a dos 42,Accessoires,Sac a dos,FOU-006,345.13,460.78,1.99,1
+PRD-01015,Sac a dos 43,Accessoires,Sac a dos,FOU-006,267.75,371.27,2.29,0
+PRD-01016,Sac a dos 44,Accessoires,Sac a dos,FOU-008,192.76,242.0,4.24,1
+PRD-01017,Sac a dos 45,Accessoires,Sac a dos,FOU-002,142.7,188.71,2.06,1
+PRD-01018,Sac a dos 46,Accessoires,Sac a dos,FOU-002,47.26,62.23,3.97,1
+PRD-01019,Sac a dos 47,Accessoires,Sac a dos,FOU-004,163.32,208.07,2.76,1
+PRD-01020,Sac a dos 48,Accessoires,Sac a dos,FOU-007,156.61,196.11,3.93,1
+PRD-01021,Sac a dos 49,Accessoires,Sac a dos,FOU-004,315.99,415.01,0.91,1
+PRD-01022,Sac a dos 50,Accessoires,Sac a dos,FOU-008,297.05,405.05,0.62,1
+PRD-01023,Sac a dos 51,Accessoires,Sac a dos,FOU-008,133.52,157.46,0.92,1
+PRD-01024,Sac a dos 52,Accessoires,Sac a dos,FOU-007,32.5,38.44,1.67,1
+PRD-01025,Sac a dos 53,Accessoires,Sac a dos,FOU-003,29.29,35.6,4.44,1
+PRD-01026,Sac a dos 54,Accessoires,Sac a dos,FOU-003,256.27,294.72,3.32,1
+PRD-01027,Sac a dos 55,Accessoires,Sac a dos,FOU-008,120.14,160.35,1.02,1
+PRD-01028,Sac a dos 56,Accessoires,Sac a dos,FOU-005,130.06,171.82,4.6,1
+PRD-01029,Sac a dos 57,Accessoires,Sac a dos,FOU-002,288.53,411.02,2.93,1
+PRD-01030,Sac a dos 58,Accessoires,Sac a dos,FOU-005,206.62,290.15,0.36,1
+PRD-01031,Sac a dos 59,Accessoires,Sac a dos,FOU-006,387.32,445.52,0.59,1
+PRD-01032,Sac a dos 60,Accessoires,Sac a dos,FOU-007,17.32,22.16,3.14,1
+PRD-01033,Sac a dos 61,Accessoires,Sac a dos,FOU-004,165.38,211.78,3.33,1
+PRD-01034,Sac a dos 62,Accessoires,Sac a dos,FOU-006,79.35,100.41,4.21,1
+PRD-01035,Sac a dos 63,Accessoires,Sac a dos,FOU-003,399.0,539.06,0.11,1
+PRD-01036,Sac a dos 64,Accessoires,Sac a dos,FOU-007,61.88,87.59,4.88,1
+PRD-01037,Sac a dos 65,Accessoires,Sac a dos,FOU-008,59.2,82.39,4.47,1
+PRD-01038,Sac a dos 66,Accessoires,Sac a dos,FOU-008,372.47,497.98,2.57,1
+PRD-01039,Sac a dos 67,Accessoires,Sac a dos,FOU-003,182.77,229.67,2.15,0
+PRD-01040,Sac a dos 68,Accessoires,Sac a dos,FOU-005,201.77,276.28,2.08,1
+PRD-01041,Sac a dos 69,Accessoires,Sac a dos,FOU-008,149.95,216.45,3.54,1
+PRD-01042,Sac a dos 70,Accessoires,Sac a dos,FOU-003,195.21,264.93,3.66,1
+PRD-01043,Sac a dos 71,Accessoires,Sac a dos,FOU-005,344.44,473.67,2.35,1
+PRD-01044,Sac a dos 72,Accessoires,Sac a dos,FOU-008,356.52,419.46,3.17,1
+PRD-01045,Sac a dos 73,Accessoires,Sac a dos,FOU-005,269.14,364.74,3.08,1
+PRD-01046,Sac a dos 74,Accessoires,Sac a dos,FOU-008,216.34,249.49,2.59,1
+PRD-01047,Sac a dos 75,Accessoires,Sac a dos,FOU-005,294.86,376.33,1.48,0
+PRD-01048,Sac a dos 76,Accessoires,Sac a dos,FOU-005,369.53,508.04,0.35,1
+PRD-01049,Sac a dos 77,Accessoires,Sac a dos,FOU-005,71.79,83.67,4.05,1
+PRD-01050,Sac a dos 78,Accessoires,Sac a dos,FOU-002,118.29,138.96,4.26,1
+PRD-01051,Sac a dos 79,Accessoires,Sac a dos,FOU-005,57.35,70.79,0.12,1
+PRD-01052,Sac a dos 80,Accessoires,Sac a dos,FOU-003,73.97,98.2,3.31,1
+PRD-01053,Sac a dos 81,Accessoires,Sac a dos,FOU-004,74.28,102.86,2.45,1
+PRD-01054,Montre classique 1,Accessoires,Montre classique,FOU-002,345.5,432.86,4.84,1
+PRD-01055,Montre classique 2,Accessoires,Montre classique,FOU-007,329.58,461.84,3.86,1
+PRD-01056,Montre classique 3,Accessoires,Montre classique,FOU-004,178.87,239.91,2.91,1
+PRD-01057,Montre classique 4,Accessoires,Montre classique,FOU-002,26.46,32.53,0.31,1
+PRD-01058,Montre classique 5,Accessoires,Montre classique,FOU-004,193.11,249.67,1.93,1
+PRD-01059,Montre classique 6,Accessoires,Montre classique,FOU-007,192.46,229.71,0.11,1
+PRD-01060,Montre classique 7,Accessoires,Montre classique,FOU-001,182.28,246.72,0.53,1
+PRD-01061,Montre classique 8,Accessoires,Montre classique,FOU-005,144.76,203.14,1.71,1
+PRD-01062,Montre classique 9,Accessoires,Montre classique,FOU-007,43.82,58.99,2.33,1
+PRD-01063,Montre classique 10,Accessoires,Montre classique,FOU-004,100.51,135.85,2.62,1
+PRD-01064,Montre classique 11,Accessoires,Montre classique,FOU-001,397.32,494.26,3.38,1
+PRD-01065,Montre classique 12,Accessoires,Montre classique,FOU-002,9.72,11.46,3.44,1
+PRD-01066,Montre classique 13,Accessoires,Montre classique,FOU-001,291.47,357.22,0.17,1
+PRD-01067,Montre classique 14,Accessoires,Montre classique,FOU-004,375.71,506.07,4.75,1
+PRD-01068,Montre classique 15,Accessoires,Montre classique,FOU-003,284.69,337.64,1.91,1
+PRD-01069,Montre classique 16,Accessoires,Montre classique,FOU-003,260.92,362.93,4.49,1
+PRD-01070,Montre classique 17,Accessoires,Montre classique,FOU-002,105.07,135.55,3.21,1
+PRD-01071,Montre classique 18,Accessoires,Montre classique,FOU-006,114.17,145.92,1.32,1
+PRD-01072,Montre classique 19,Accessoires,Montre classique,FOU-007,114.53,133.85,1.7,1
+PRD-01073,Montre classique 20,Accessoires,Montre classique,FOU-008,382.46,470.2,0.39,1
+PRD-01074,Montre classique 21,Accessoires,Montre classique,FOU-008,84.26,106.82,0.59,1
+PRD-01075,Montre classique 22,Accessoires,Montre classique,FOU-002,175.35,233.95,4.57,1
+PRD-01076,Montre classique 23,Accessoires,Montre classique,FOU-005,45.8,53.67,3.9,0
+PRD-01077,Montre classique 24,Accessoires,Montre classique,FOU-001,201.59,271.31,4.67,1
+PRD-01078,Montre classique 25,Accessoires,Montre classique,FOU-007,110.24,149.93,2.89,1
+PRD-01079,Montre classique 26,Accessoires,Montre classique,FOU-007,376.26,488.09,2.05,1
+PRD-01080,Montre classique 27,Accessoires,Montre classique,FOU-004,325.85,381.58,0.07,1
+PRD-01081,Montre classique 28,Accessoires,Montre classique,FOU-006,328.1,424.76,1.7,1
+PRD-01082,Montre classique 29,Accessoires,Montre classique,FOU-002,26.8,38.84,1.86,1
+PRD-01083,Montre classique 30,Accessoires,Montre classique,FOU-005,139.32,195.38,3.26,1
+PRD-01084,Montre classique 31,Accessoires,Montre classique,FOU-004,20.54,25.99,1.53,1
+PRD-01085,Montre classique 32,Accessoires,Montre classique,FOU-008,47.17,63.99,0.47,1
+PRD-01086,Montre classique 33,Accessoires,Montre classique,FOU-004,295.45,352.17,0.18,1
+PRD-01087,Montre classique 34,Accessoires,Montre classique,FOU-005,99.2,125.65,2.52,1
+PRD-01088,Montre classique 35,Accessoires,Montre classique,FOU-001,325.65,468.93,0.23,1
+PRD-01089,Montre classique 36,Accessoires,Montre classique,FOU-002,316.17,367.66,1.1,1
+PRD-01090,Montre classique 37,Accessoires,Montre classique,FOU-003,211.63,303.06,3.72,1
+PRD-01091,Montre classique 38,Accessoires,Montre classique,FOU-008,33.45,45.85,3.29,1
+PRD-01092,Montre classique 39,Accessoires,Montre classique,FOU-003,367.62,427.81,0.12,1
+PRD-01093,Montre classique 40,Accessoires,Montre classique,FOU-002,362.34,505.91,2.31,1
+PRD-01094,Montre classique 41,Accessoires,Montre classique,FOU-002,238.46,332.73,0.62,1
+PRD-01095,Montre classique 42,Accessoires,Montre classique,FOU-004,248.17,290.09,2.16,1
+PRD-01096,Montre classique 43,Accessoires,Montre classique,FOU-006,392.97,531.89,0.65,1
+PRD-01097,Montre classique 44,Accessoires,Montre classique,FOU-004,220.62,275.0,3.83,1
+PRD-01098,Montre classique 45,Accessoires,Montre classique,FOU-003,137.52,163.13,3.8,1
+PRD-01099,Montre classique 46,Accessoires,Montre classique,FOU-004,151.12,181.27,4.63,0
+PRD-01100,Montre classique 47,Accessoires,Montre classique,FOU-007,44.49,62.47,3.9,0
+PRD-01101,Montre classique 48,Accessoires,Montre classique,FOU-003,197.35,227.33,4.63,1
+PRD-01102,Montre classique 49,Accessoires,Montre classique,FOU-008,239.52,295.84,3.48,1
+PRD-01103,Montre classique 50,Accessoires,Montre classique,FOU-007,257.73,336.83,1.23,1
+PRD-01104,Montre classique 51,Accessoires,Montre classique,FOU-008,278.21,369.71,3.08,1
+PRD-01105,Montre classique 52,Accessoires,Montre classique,FOU-007,331.46,411.13,0.07,1
+PRD-01106,Montre classique 53,Accessoires,Montre classique,FOU-002,51.42,67.31,3.11,1
+PRD-01107,Montre classique 54,Accessoires,Montre classique,FOU-008,394.78,514.11,3.86,1
+PRD-01108,Montre classique 55,Accessoires,Montre classique,FOU-003,114.19,137.95,3.44,1
+PRD-01109,Montre classique 56,Accessoires,Montre classique,FOU-001,192.39,231.43,0.32,1
+PRD-01110,Montre classique 57,Accessoires,Montre classique,FOU-008,87.79,107.58,0.26,1
+PRD-01111,Montre classique 58,Accessoires,Montre classique,FOU-001,370.32,445.41,2.45,1
+PRD-01112,Montre classique 59,Accessoires,Montre classique,FOU-006,358.56,489.94,2.12,1
+PRD-01113,Montre classique 60,Accessoires,Montre classique,FOU-002,359.86,438.68,1.66,1
+PRD-01114,Montre classique 61,Accessoires,Montre classique,FOU-007,296.41,418.22,4.46,1
+PRD-01115,Montre classique 62,Accessoires,Montre classique,FOU-007,236.11,275.38,0.77,1
+PRD-01116,Montre classique 63,Accessoires,Montre classique,FOU-003,184.72,233.89,2.32,1
+PRD-01117,Montre classique 64,Accessoires,Montre classique,FOU-006,146.64,180.5,0.68,1
+PRD-01118,Montre classique 65,Accessoires,Montre classique,FOU-008,28.56,34.01,2.32,1
+PRD-01119,Montre classique 66,Accessoires,Montre classique,FOU-003,140.71,199.23,3.96,1
+PRD-01120,Montre classique 67,Accessoires,Montre classique,FOU-004,246.55,296.1,0.48,1
+PRD-01121,Montre classique 68,Accessoires,Montre classique,FOU-008,198.24,287.19,4.19,1
+PRD-01122,Montre classique 69,Accessoires,Montre classique,FOU-004,293.36,402.15,1.28,1
+PRD-01123,Montre classique 70,Accessoires,Montre classique,FOU-003,92.85,132.61,4.57,1
+PRD-01124,Montre classique 71,Accessoires,Montre classique,FOU-008,170.02,197.78,3.68,1
+PRD-01125,Montre classique 72,Accessoires,Montre classique,FOU-002,173.15,219.61,2.29,1
+PRD-01126,Montre classique 73,Accessoires,Montre classique,FOU-007,225.6,260.28,4.75,1
+PRD-01127,Montre classique 74,Accessoires,Montre classique,FOU-002,121.84,163.79,0.13,1
+PRD-01128,Montre classique 75,Accessoires,Montre classique,FOU-001,68.91,88.74,4.88,1
+PRD-01129,Montre classique 76,Accessoires,Montre classique,FOU-003,59.76,81.33,3.96,1
+PRD-01130,Montre classique 77,Accessoires,Montre classique,FOU-002,188.4,252.46,1.96,1
+PRD-01131,Montre classique 78,Accessoires,Montre classique,FOU-005,214.71,266.02,3.51,1
+PRD-01132,Montre classique 79,Accessoires,Montre classique,FOU-002,232.22,281.48,3.12,1
+PRD-01133,Montre classique 80,Accessoires,Montre classique,FOU-006,373.24,486.86,4.45,1
+PRD-01134,Montre classique 81,Accessoires,Montre classique,FOU-006,149.41,199.57,1.86,1
+PRD-01135,Bracelet 1,Accessoires,Bracelet,FOU-004,283.43,373.63,0.74,1
+PRD-01136,Bracelet 2,Accessoires,Bracelet,FOU-004,218.16,293.36,3.78,1
+PRD-01137,Bracelet 3,Accessoires,Bracelet,FOU-007,131.58,186.76,1.42,1
+PRD-01138,Bracelet 4,Accessoires,Bracelet,FOU-002,141.36,183.18,2.38,1
+PRD-01139,Bracelet 5,Accessoires,Bracelet,FOU-008,331.02,469.99,3.12,1
+PRD-01140,Bracelet 6,Accessoires,Bracelet,FOU-002,378.42,527.0,0.98,1
+PRD-01141,Bracelet 7,Accessoires,Bracelet,FOU-003,39.49,50.04,1.48,1
+PRD-01142,Bracelet 8,Accessoires,Bracelet,FOU-003,48.2,59.42,2.51,1
+PRD-01143,Bracelet 9,Accessoires,Bracelet,FOU-005,210.67,281.91,2.11,1
+PRD-01144,Bracelet 10,Accessoires,Bracelet,FOU-007,373.03,482.02,2.25,1
+PRD-01145,Bracelet 11,Accessoires,Bracelet,FOU-004,120.15,140.44,4.18,1
+PRD-01146,Bracelet 12,Accessoires,Bracelet,FOU-006,137.67,182.22,2.46,1
+PRD-01147,Bracelet 13,Accessoires,Bracelet,FOU-008,214.42,281.86,1.56,1
+PRD-01148,Bracelet 14,Accessoires,Bracelet,FOU-005,316.79,380.63,1.17,1
+PRD-01149,Bracelet 15,Accessoires,Bracelet,FOU-003,118.82,166.78,1.8,1
+PRD-01150,Bracelet 16,Accessoires,Bracelet,FOU-005,70.71,100.92,0.95,1
+PRD-01151,Bracelet 17,Accessoires,Bracelet,FOU-003,284.7,404.68,0.85,1
+PRD-01152,Bracelet 18,Accessoires,Bracelet,FOU-008,397.54,525.69,1.34,1
+PRD-01153,Bracelet 19,Accessoires,Bracelet,FOU-006,227.18,263.62,4.89,1
+PRD-01154,Bracelet 20,Accessoires,Bracelet,FOU-005,182.13,262.75,0.65,0
+PRD-01155,Bracelet 21,Accessoires,Bracelet,FOU-008,372.77,514.63,4.64,1
+PRD-01156,Bracelet 22,Accessoires,Bracelet,FOU-006,388.21,510.05,3.25,1
+PRD-01157,Bracelet 23,Accessoires,Bracelet,FOU-003,358.91,517.15,4.01,1
+PRD-01158,Bracelet 24,Accessoires,Bracelet,FOU-002,369.31,462.23,3.67,1
+PRD-01159,Bracelet 25,Accessoires,Bracelet,FOU-005,60.07,79.01,0.17,1
+PRD-01160,Bracelet 26,Accessoires,Bracelet,FOU-006,92.04,115.71,0.32,1
+PRD-01161,Bracelet 27,Accessoires,Bracelet,FOU-005,235.46,286.47,1.02,1
+PRD-01162,Bracelet 28,Accessoires,Bracelet,FOU-002,340.53,460.78,4.88,1
+PRD-01163,Bracelet 29,Accessoires,Bracelet,FOU-001,198.73,264.5,4.55,1
+PRD-01164,Bracelet 30,Accessoires,Bracelet,FOU-006,63.44,89.21,1.96,0
+PRD-01165,Bracelet 31,Accessoires,Bracelet,FOU-008,141.24,175.48,4.38,1
+PRD-01166,Bracelet 32,Accessoires,Bracelet,FOU-007,292.5,375.36,4.03,1
+PRD-01167,Bracelet 33,Accessoires,Bracelet,FOU-007,323.24,465.82,3.66,1
+PRD-01168,Bracelet 34,Accessoires,Bracelet,FOU-003,335.03,445.38,1.08,1
+PRD-01169,Bracelet 35,Accessoires,Bracelet,FOU-002,347.67,502.73,4.67,1
+PRD-01170,Bracelet 36,Accessoires,Bracelet,FOU-005,153.43,176.75,2.1,1
+PRD-01171,Bracelet 37,Accessoires,Bracelet,FOU-003,285.55,393.08,1.04,1
+PRD-01172,Bracelet 38,Accessoires,Bracelet,FOU-005,119.34,154.8,4.18,1
+PRD-01173,Bracelet 39,Accessoires,Bracelet,FOU-001,225.92,291.22,3.97,1
+PRD-01174,Bracelet 40,Accessoires,Bracelet,FOU-008,123.57,165.85,0.66,1
+PRD-01175,Bracelet 41,Accessoires,Bracelet,FOU-004,118.64,142.82,0.19,1
+PRD-01176,Bracelet 42,Accessoires,Bracelet,FOU-006,199.75,287.88,2.93,1
+PRD-01177,Bracelet 43,Accessoires,Bracelet,FOU-008,348.0,465.76,4.87,1
+PRD-01178,Bracelet 44,Accessoires,Bracelet,FOU-001,152.41,208.78,4.23,1
+PRD-01179,Bracelet 45,Accessoires,Bracelet,FOU-003,28.11,35.02,1.82,1
+PRD-01180,Bracelet 46,Accessoires,Bracelet,FOU-006,147.66,197.99,0.29,1
+PRD-01181,Bracelet 47,Accessoires,Bracelet,FOU-004,257.38,301.92,3.84,1
+PRD-01182,Bracelet 48,Accessoires,Bracelet,FOU-006,42.33,58.24,4.37,1
+PRD-01183,Bracelet 49,Accessoires,Bracelet,FOU-006,275.56,341.78,0.52,1
+PRD-01184,Bracelet 50,Accessoires,Bracelet,FOU-005,330.21,381.02,1.9,1
+PRD-01185,Bracelet 51,Accessoires,Bracelet,FOU-002,139.42,198.43,1.13,1
+PRD-01186,Bracelet 52,Accessoires,Bracelet,FOU-002,333.47,463.03,2.12,1
+PRD-01187,Bracelet 53,Accessoires,Bracelet,FOU-001,51.04,60.71,2.42,1
+PRD-01188,Bracelet 54,Accessoires,Bracelet,FOU-006,148.21,206.77,0.9,1
+PRD-01189,Bracelet 55,Accessoires,Bracelet,FOU-003,299.06,354.56,4.29,1
+PRD-01190,Bracelet 56,Accessoires,Bracelet,FOU-003,94.5,112.23,4.91,1
+PRD-01191,Bracelet 57,Accessoires,Bracelet,FOU-001,306.39,362.62,3.88,1
+PRD-01192,Bracelet 58,Accessoires,Bracelet,FOU-001,21.79,25.76,2.37,1
+PRD-01193,Bracelet 59,Accessoires,Bracelet,FOU-001,22.1,27.41,3.79,1
+PRD-01194,Bracelet 60,Accessoires,Bracelet,FOU-004,368.44,446.41,0.96,1
+PRD-01195,Bracelet 61,Accessoires,Bracelet,FOU-005,40.86,57.36,4.75,1
+PRD-01196,Bracelet 62,Accessoires,Bracelet,FOU-004,68.42,88.96,2.55,1
+PRD-01197,Bracelet 63,Accessoires,Bracelet,FOU-004,328.74,453.32,3.59,1
+PRD-01198,Bracelet 64,Accessoires,Bracelet,FOU-001,72.85,100.26,4.87,1
+PRD-01199,Bracelet 65,Accessoires,Bracelet,FOU-008,89.54,116.51,1.86,1
+PRD-01200,Bracelet 66,Accessoires,Bracelet,FOU-003,178.67,256.81,4.18,1

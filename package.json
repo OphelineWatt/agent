@@ -1,0 +1,19 @@
+{
+  "name": "novaretail-agent-hybrid",
+  "version": "1.0.0",
+  "description": "Agent IA Node.js — RAG + Text-to-SQL sur datamarts Databricks NovaRetail + Ollama",
+  "type": "module",
+  "scripts": {
+    "index": "node scripts/index-databricks.js",
+    "index:local": "node scripts/index-local-csv.js",
+    "schema": "node scripts/fetch-schema.js",
+    "chat": "node src/chat/cli.js",
+    "serve": "node src/chat/server.js"
+  },
+  "engines": { "node": ">=18" },
+  "dependencies": {
+    "@databricks/sql": "^1.16.0",
+    "dotenv": "^16.4.7",
+    "express": "^4.21.2"
+  }
+}

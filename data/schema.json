@@ -1,0 +1,59 @@
+{
+  "tables": [
+    {
+      "name": "workspace.datamart.dm_ventes_commercial",
+      "columns": [
+        {
+          "name": "date_vente",
+          "type": "date",
+          "comment": "Date de la vente"
+        },
+        {
+          "name": "canal",
+          "type": "string",
+          "comment": "Canal de vente"
+        },
+        {
+          "name": "categorie",
+          "type": "string",
+          "comment": "Catégorie produit"
+        },
+        {
+          "name": "ca_ht",
+          "type": "double",
+          "comment": "Chiffre d'affaires hors taxes"
+        },
+        {
+          "name": "nb_lignes",
+          "type": "int",
+          "comment": "Nombre de lignes de vente"
+        }
+      ]
+    },
+    {
+      "name": "workspace.datamart.dm_marketing_client",
+      "columns": [
+        {
+          "name": "client_id",
+          "type": "string",
+          "comment": "Identifiant client"
+        },
+        {
+          "name": "segment",
+          "type": "string",
+          "comment": "Segment client"
+        },
+        {
+          "name": "churn_90j",
+          "type": "int",
+          "comment": "Churn 90 jours"
+        },
+        {
+          "name": "region",
+          "type": "string",
+          "comment": "Région"
+        }
+      ]
+    }
+  ]
+}
